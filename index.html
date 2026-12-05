@@ -280,9 +280,106 @@
                         </table>
                     </div>
                     <div class="p-3 rounded-xl bg-pwbg-950/80 border border-gold-500/25 text-xs text-amber-200/90">
-                        <strong>Примечание для 1.4.6:</strong> в р8р / Нирване / Морае жёсткая привязка к ближнику нужна только на <strong>Белой</strong>; на Тёмной и Красной спокойно отстоит любой одетый дальник.
+                        <strong>Примечание для 1.4.6:</strong> в р8р / Нирване / Морае жёсткая привязка к ближнику нужна только на <strong>Белой</strong>; на Тёмной и Красной спокойно отстоит любой одетый дальник. Прист не обязателен, но чистка (друид или пуха с чисткой) крайне желательна.
                     </div>
                 </div>
+            </div>
+
+            <!-- Блок для 1.3.6: Особенности сбора + Таблица баланса ролей -->
+            <div id="extra-136-blocks" class="hidden space-y-6">
+                <!-- Инфо-блок: Особенности сбора на 1.3.6 -->
+                <div class="fantasy-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-purple-400 space-y-3">
+                    <div class="flex items-center gap-2.5">
+                        <span class="p-1.5 rounded-lg bg-purple-500/20 text-purple-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </span>
+                        <h3 class="text-base sm:text-lg font-bold text-purple-300">Особенности сбора на 1.3.6 (Классика)</h3>
+                    </div>
+                    <ul class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm text-slate-200">
+                        <li class="p-3 rounded-xl bg-pwbg-900/90 border border-slate-800">
+                            <strong class="text-gold-300">Только 6 классических классов:</strong> Обор, Вар, Прист, Дру, Маг, Лук. Нет р8р, Нирваны и морайских пух на 60 ПА по мобам.
+                        </li>
+                        <li class="p-3 rounded-xl bg-pwbg-900/90 border border-slate-800">
+                            <strong class="text-red-300">Танк, Прист и Друид — ОБЯЗАТЕЛЬНЫ:</strong> без хила, бафа на ХП и Изгнания на 20% ХП Ло пати ляжет на волнах или боссе.
+                        </li>
+                        <li class="p-3 rounded-xl bg-pwbg-900/90 border border-slate-800">
+                            <strong class="text-emerald-300">Идеальная шестёрка:</strong> по 1 каждого класса. Если нет 2-го дальника — его заменит 2-й Вар (на Тёмную, а Танк — на Красную).
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Таблица баланса ролей 1.3.6 -->
+                <div class="fantasy-card rounded-2xl p-5 sm:p-6 space-y-4">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-gold-300">Баланс ролей 1.3.6 (Идеальная шестёрка)</h3>
+                        <p class="text-xs text-slate-400 mt-0.5">Оптимальное распределение 6 классических классов по 5 локациям</p>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                            <thead>
+                                <tr class="border-b border-slate-800 text-gold-300/90 uppercase text-[11px] tracking-wider">
+                                    <th class="py-2.5 pr-3">Роль</th>
+                                    <th class="py-2.5 px-3">Кол-во</th>
+                                    <th class="py-2.5 px-3">Локации</th>
+                                    <th class="py-2.5 pl-3">Почему именно так на 1.3.6</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-800/80 text-slate-200">
+                                <tr class="hover:bg-pwbg-900/60 transition">
+                                    <td class="py-3 pr-3 font-bold text-slate-100 whitespace-nowrap">Ближник / Масс-ДД (Вар)</td>
+                                    <td class="py-3 px-3 font-bold whitespace-nowrap">1–2 чел. (топоры)</td>
+                                    <td class="py-3 px-3"><span class="text-slate-100 font-semibold">Белая</span> (2-й на <span class="text-purple-300 font-semibold">Тёмную</span>)</td>
+                                    <td class="py-3 pl-3 text-slate-300">Главный АОЕ-урон и станы на короткой дороге (пачки по 3 моба), плюс драки на боссах.</td>
+                                </tr>
+                                <tr class="hover:bg-pwbg-900/60 transition">
+                                    <td class="py-3 pr-3 font-bold text-sky-300 whitespace-nowrap">Дальники (Маг, Лук)</td>
+                                    <td class="py-3 px-3 font-bold whitespace-nowrap">1–2 чел.</td>
+                                    <td class="py-3 px-3"><span class="text-amber-300 font-semibold">Жёлтая</span> и <span class="text-sky-300 font-semibold">Синяя</span></td>
+                                    <td class="py-3 pl-3 text-slate-300">Мобы-дальники (на Жёлтой отбегают и вешают шипы) — ближникам там тяжело.</td>
+                                </tr>
+                                <tr class="hover:bg-pwbg-900/60 transition">
+                                    <td class="py-3 pr-3 font-bold text-emerald-300 whitespace-nowrap">Друид (Чистка + дальник)</td>
+                                    <td class="py-3 px-3 font-bold whitespace-nowrap">1 чел. (обяз.)</td>
+                                    <td class="py-3 px-3"><span class="text-sky-300 font-semibold">Синяя</span> или <span class="text-amber-300 font-semibold">Жёлтая</span></td>
+                                    <td class="py-3 pl-3 text-slate-300">Пет помогает держать волну, а на Кровавом Ло (20% ХП) Изгнание критически необходимо.</td>
+                                </tr>
+                                <tr class="hover:bg-pwbg-900/60 transition">
+                                    <td class="py-3 pr-3 font-bold text-amber-300 whitespace-nowrap">Танк (Обор)</td>
+                                    <td class="py-3 px-3 font-bold whitespace-nowrap">1 чел. (обяз.)</td>
+                                    <td class="py-3 px-3"><span class="text-purple-300 font-semibold">Тёмная</span> или <span class="text-red-400 font-semibold">Красная</span></td>
+                                    <td class="py-3 pl-3 text-slate-300">Баф на ХП, агр всех 5 генералов и Ло, страховка Белой.</td>
+                                </tr>
+                                <tr class="hover:bg-pwbg-900/60 transition">
+                                    <td class="py-3 pr-3 font-bold text-gold-300 whitespace-nowrap">Прист (Хил / Сфера)</td>
+                                    <td class="py-3 px-3 font-bold whitespace-nowrap">1 чел. (обяз.)</td>
+                                    <td class="py-3 px-3"><span class="text-red-400 font-semibold">Красная</span> / хелп <span class="text-slate-100 font-semibold">Белой</span></td>
+                                    <td class="py-3 pl-3 text-slate-300">Бафы, рес, хил Вара на Белой, сфера и хил на генералах и Ло.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Своя кричалка (проверка 79 символов) -->
+            <div class="fantasy-card rounded-2xl p-4 sm:p-5 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <label for="custom-shout-input" class="text-sm font-bold text-gold-300">Своя кричалка (проверка строгого лимита 79 символов PW)</label>
+                    <span id="custom-shout-counter" class="text-xs font-mono font-bold text-emerald-400">0/79</span>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2.5">
+                    <input id="custom-shout-input" type="text" placeholder="Введите или отредактируйте свою кричалку в Мир / Горн..." class="flex-1 bg-pwbg-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-gold-500">
+                    <button id="custom-shout-copy-btn" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shrink-0">
+                        Копировать
+                    </button>
+                </div>
+            </div>
+
+            <!-- Фильтр категорий кричалок -->
+            <div id="shout-category-filters" class="flex flex-wrap gap-2">
+                <!-- Генерируется через JS -->
             </div>
 
             <!-- Контейнер категорий кричалок -->
@@ -479,8 +576,8 @@
 
                     <div class="pt-3 border-t border-slate-800 space-y-2">
                         <div class="flex items-center justify-between text-xs text-slate-400">
-                            <span>Короткая строка для чата PW (&lt;80 симв.):</span>
-                            <span id="loc-chat-len" class="font-mono text-emerald-400 font-semibold">0/80</span>
+                            <span>Короткая строка для чата PW (до 79 симв.):</span>
+                            <span id="loc-chat-len" class="font-mono text-emerald-400 font-semibold">0/79</span>
                         </div>
                         <div id="loc-chat-preview" class="text-xs font-mono bg-pwbg-950 border border-slate-800 rounded-lg px-3 py-2 text-slate-300 break-words"></div>
                         <button id="copy-loc-btn" class="w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-lg shadow-gold-500/15">
@@ -579,7 +676,7 @@
 
                     <!-- Вкладка 1: Игровой чат PW -->
                     <div id="tab-pw" class="output-panel space-y-2.5">
-                        <p class="text-xs text-slate-400">Лимит чата PW — до 80 символов. Счётчик подсветится красным, если строка превысит лимит:</p>
+                        <p class="text-xs text-slate-400">Строгий лимит чата PW — до 79 символов. Счётчик подсветится красным, если строка превысит 79:</p>
                         <div id="pw-chat-lines" class="space-y-2.5"></div>
                     </div>
 
@@ -625,8 +722,8 @@
                     <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-gold-300">5. Этап 2 — Зачистка дорог и 5 Генералов</h2>
                     <p class="text-sm text-slate-400 mt-1">После 180/180 на всех 5 локациях пати собирается вместе и по очереди зачищает дороги к боссам</p>
                 </div>
-                <button onclick="copyWithFeedback(this, 'Сбор в центре, чистим ВСЕХ мобов по пути к генералу!')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-lg shadow-gold-500/15 shrink-0">
-                    Копировать команду ПЛа в чат PW
+                <button onclick="copyWithFeedback(this, '180/180 готовы! Все в центр, чистим дороги к боссам ВСЕХ мобов, не бежим!')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-lg shadow-gold-500/15 shrink-0">
+                    Копировать команду в чат PW (73/79)
                 </button>
             </div>
 
@@ -675,8 +772,8 @@
                     <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-red-400">6. Финал — Кровавый Ло</h2>
                     <p class="text-sm text-slate-400 mt-1">Появляется после убийства всех 5 генералов. Потяните ползунок ХП, чтобы проверить тайминг чистки</p>
                 </div>
-                <button onclick="copyWithFeedback(this, 'На 20% ХП у Ло баф ярости! Дру — сразу Изгнание (чистка), остальные осторожно!')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-red-600 hover:bg-red-500 text-white transition shadow-lg shadow-red-900/30 shrink-0">
-                    Копировать макрос в чат PW
+                <button onclick="copyWithFeedback(this, 'На 20% ХП Ло бафнется на ярость — СРАЗУ чистка! Без чистки юзаем иммунки!')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-red-600 hover:bg-red-500 text-white transition shadow-lg shadow-red-900/30 shrink-0">
+                    Копировать макрос в чат PW (73/79)
                 </button>
             </div>
 
@@ -798,107 +895,168 @@
         // ==========================================
         // 2. РАЗДЕЛ 1: КРИЧАЛКИ В МИР И ГОРН (1.4.6 / 1.3.6)
         // ==========================================
+        const PW_MAX_LEN = 80;
+
         const SHOUTS_DATA = {
             '146': {
                 tip: 'На 1.4.6 (р8р / Нирвана / Морай) прист не обязателен, но на кричалку без фильтра часто просятся слабые твины. Используйте мягкий фильтр «шифт пухи в ПМ», чтобы контролировать состав.',
                 categories: [
                     {
-                        title: 'Идеальный сбор (мягкий фильтр через шифт)',
+                        title: 'Сбор с нуля (с фильтром по пухе)',
                         badge: 'Мир',
                         badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
                         accent: 'border-l-gold-400',
                         items: [
-                            'В ГБП фулл до Ло нужны ДД и чистка! Знать ТП не надо, всё распишу. Шифт пухи в ПМ',
-                            'ГБП фулл до Ло (титулы/фарм)! Нужны бодрые ДД, по ТП проведу. + и шифт в ПМ',
-                            'Собираю ГБП до Ло! Миражи с меня, гайд по ТП дам. Нужны ДД с уроном, шифт в ПМ'
+                            'В ГБП до Ло +5 и + чистка! ТП знать не надо, распишу. Шифт в ПМ и Профу',
+                            'В ГБП фулл до Ло +ДД + чистка! ТП знать не надо, распишу. Шифт в ПМ и Профу',
+                            'ГБП фулл до Ло бодрые ДД! ТП не надо знать, дам знать куда тп. Шифт в ПМ и Профу',
+                            'В ГБП до Ло (титулы/фарм) +ДД +чистка. Миражи с меня, шифт в ПМ и Профу',
+                            'ГБП фулл до Ло +ДД (прист не нужен). По ТП проведу, шифт пухи в ПМ и Профу',
+                            'В ГБП до Ло +ДД с уроном! Карту ТП скину, не вайпнемся. Шифт в ПМ и Профу'
                         ]
                     },
                     {
-                        title: 'Когда 1–2 слабых уже в пати (добор сильных)',
+                        title: 'Добор сильных (если 1–2 слабых уже в пати)',
                         badge: 'Мир',
                         badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
                         accent: 'border-l-amber-400',
                         items: [
-                            'В ГБП фулл до Ло нужны сильные ДД (р8р/нирвана/морай) на сложные локи! Шифт в ПМ',
-                            'ГБП до Ло, добор: нужен мощный масс-ДД (Страж/Вар) на Белую и старт! Шифт в ПМ',
-                            'В ГБП фулл до Ло нужны +2 крепких ДД и чистка, по ТП всё расскажу. Шифт в ПМ'
+                            'В ГБП до Ло +сильные ДД (р8р/нирвана/морай) на сложные локи! Шифт и Профу',
+                            'ГБП до Ло +мощный масс-ДД (Страж/Вар) на Белую и старт! Шифт в ПМ',
+                            'В ГБП фулл до Ло +2 крепких ДД +чистка! По ТП распишу, шифт в ПМ и Профу',
+                            'ГБП до Ло +топ ДД на Белую/Тёмную! Миражи мои, ТП дам. Шифт в ПМ и Профу'
                         ]
                     },
                     {
-                        title: 'Упор на титулы и новичков (с шифтом)',
+                        title: 'Добор по ролям и локациям',
+                        badge: 'Мир',
+                        badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                        accent: 'border-l-sky-400',
+                        items: [
+                            'В ГБП до Ло +Страж/Вар на Белую и летим! ТП знать не надо, шифт',
+                            'ГБП фулл до Ло +дальник (Маг/Лук/Шам) на Жёлтую/Синюю! Шифт в ПМ',
+                            'В ГБП до Ло +чистка (Дру или пуха) и старт! Миражи есть, + в ПМ',
+                            'ГБП до Ло +1 любой ДД и старт! Знать ТП не надо, всё распишу. +',
+                            'В ГБП фулл до Ло +2 ДД (1 ближник, 1 дальник)! Гайд ТП дам, шифт',
+                            'ГБП до Ло +ближник с массами (Вар/Страж/Син)! По ТП распишу, шифт',
+                            'В ГБП до Ло +Прист/Танк на подстраховку или +ДД и старт! + в ПМ'
+                        ]
+                    },
+                    {
+                        title: 'Титулы и новички',
                         badge: 'Мир',
                         badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
                         accent: 'border-l-emerald-400',
                         items: [
-                            'Кто хочет закрыть титулы в ГБП? Идём до Ло! Знать ТП не надо, всё распишу. Шифт в ПМ',
-                            'ГБП фулл до Ло для тех, кто ни разу не был! Скину карту ТП, не вайпнемся. + и шифт'
+                            'В ГБП до Ло за титулами +ДД! Знать ТП не надо, всё распишу. + в ПМ',
+                            'ГБП до Ло (титулы/квесты) +все! Скину карту ТП, проведу за ручку',
+                            'Кто за титулами в ГБП до Ло? +ДД, миражи с меня, ТП объясню! + ПМ'
                         ]
                     },
                     {
-                        title: 'Для Горна (отсев голых твинов)',
+                        title: 'Когда в мире тихо (берём всех)',
+                        badge: 'Мир',
+                        badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                        accent: 'border-l-purple-400',
+                        items: [
+                            'В ГБП до Ло +ВСЕ (любой класс)! ТП знать не надо, распишу. + в ПМ и Профу',
+                            'ГБП фулл до Ло +любые тела, миражи с меня! Есть гайд по ТП. + в ПМ и Профу',
+                            'В ГБП до Ло +любой класс (закроем титулы без вайпов)! + в ПМ и Профу'
+                        ]
+                    },
+                    {
+                        title: 'В Горн (1.4.6)',
                         badge: 'Горн',
                         badgeClass: 'bg-red-500/15 text-red-300 border-red-500/40',
                         accent: 'border-l-red-400',
                         items: [
-                            'Собираю ГБП фулл до Ло! Нужны ДД с хорошим уроном и чистка (прист не обязателен). Знать ТП не надо — всё распишу, миражи с меня! Шифт пухи в ПМ',
-                            'Кто давно хотел закрыть титулы в ГБП? Идём до Ло! Скину понятный гайд по ТП, пройдём без вайпов! Нужны ДД и чистка, шифт в ПМ'
+                            'ГБП фулл до Ло +ДД +чистка! ТП знать не надо, миражи мои. Шифт ПМ!',
+                            'В ГБП до Ло (титулы) +все! Дам карту ТП, без вайпов, миражи мои! +'
                         ]
                     }
                 ]
             },
             '136': {
-                tip: 'На 1.3.6 всего 6 классов (Обор, Вар, Прист, Дру, Маг, Лук), нет р8р/Нирваны/Морая — Прист, Танк и Друид обязательны.',
+                tip: 'На 1.3.6 всего 6 классов (Обор, Вар, Прист, Дру, Маг, Лук), нет р8р/Нирваны/Морая — Прист, Танк и Друид (Изгнание на 20% Ло) обязательны.',
                 categories: [
                     {
-                        title: 'Грамотный сбор с нуля',
+                        title: 'Сбор с нуля (классика)',
                         badge: 'Мир',
                         badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
                         accent: 'border-l-gold-400',
                         items: [
-                            'В ГБП фулл (до Ло) нужны: Танк, Прист, Вар, Дру и ДД (Маг/Лук) 95+. Миражи есть, + в ПМ'
+                            'В ГБП фулл до Ло +Танк +Прист +Вар +Дру +ДД! Миражи есть, + в ПМ',
+                            'ГБП до Ло +Танк +Прист +Вар +Дру +Маг/Лук. ТП знать не надо! + ПМ',
+                            'В ГБП до Ло (титулы/фарм) +все профы 95+! Карту ТП скину, + в ПМ и Профу',
+                            'ГБП фулл до Ло +Танк +Прист +ДД! Миражи с меня, по ТП распишу. + в ПМ'
                         ]
                     },
                     {
                         title: 'Добор ключевых ролей',
                         badge: 'Мир',
                         badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
-                        accent: 'border-l-sky-400',
+                        accent: 'border-l-amber-400',
                         items: [
-                            'ГБП фулл до Ло, добор: Прист + Дру (чистка) + ДД. По телепортам всё объясню! + в ПМ'
+                            'В ГБП до Ло +Прист +Танк и старт! Знать ТП не надо, распишу. + ПМ',
+                            'ГБП фулл до Ло +Прист (хил/сфера) и летим! Миражи есть, ТП дам. +',
+                            'В ГБП до Ло +Танк (баф/боссы) и старт! По ТП всё объясню, + в ПМ',
+                            'В ГБП до Ло +Вар (топоры/драки на Белую)! Знать ТП не надо, + в ПМ',
+                            'ГБП фулл до Ло +Дру (чистка на Ло) и старт! Миражи мои, + в ПМ',
+                            'ГБП до Ло +Прист +Дру (чистка) +ДД! Скину карту ТП, без вайпов. +'
                         ]
                     },
                     {
-                        title: 'Если в мире тихо (мягкий сбор)',
+                        title: 'Добор ДД по локациям',
+                        badge: 'Мир',
+                        badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                        accent: 'border-l-sky-400',
+                        items: [
+                            'В ГБП до Ло +дальник (Маг/Лук) на Жёлтую/Синюю! ТП объясню, + ПМ',
+                            'ГБП фулл до Ло +Маг/Лук +Вар! Миражи есть, по ТП всё распишу. +',
+                            'В ГБП до Ло +1 любой ДД (Маг/Лук/Вар) и летим! Карту ТП дам. + ПМ',
+                            'ГБП до Ло +2 ДД (желательно Маг и Лук)! ТП знать не надо, + в ПМ'
+                        ]
+                    },
+                    {
+                        title: 'Когда в мире тихо (мягкий сбор 90+)',
                         badge: 'Мир',
                         badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
                         accent: 'border-l-purple-400',
                         items: [
-                            'В ГБП до Ло нужны любые 90+ (очень ждём Приста и Танка). Скину схему ТП, пройдём спокойно. + в ПМ'
+                            'В ГБП до Ло +любые 90+ (очень ждём Приста и Танка)! ТП дам, + ПМ',
+                            'ГБП до Ло (титулы) +все 90+! Знать ТП не надо, всё распишу. + ПМ и Профу',
+                            'В ГБП до Ло +ВСЕ! Миражи с меня, есть удобная карта ТП. + в ПМ'
                         ]
                     },
                     {
-                        title: 'Для Горна',
+                        title: 'В Горн (1.3.6)',
                         badge: 'Горн',
                         badgeClass: 'bg-red-500/15 text-red-300 border-red-500/40',
                         accent: 'border-l-red-400',
                         items: [
-                            'Собираю ГБП фулл (1.3.6)! Нужны Танк, Прист, Дру и ДД 95+. Миражи есть, гайд по ТП дам. Плюсуем!'
+                            'ГБП фулл до Ло +Танк +Прист +Дру +ДД! Миражи мои, ТП распишу! + ПМ',
+                            'В ГБП до Ло +все профы! Дам гайд по ТП, без вайпов! + в ПМ и Профу'
                         ]
                     }
                 ]
             }
         };
 
-        function renderShouts(version) {
+        let activeShoutVer = '146';
+        let activeShoutCat = 'all';
+
+        function renderShouts(version, selectedCat = 'all') {
             const data = SHOUTS_DATA[version];
             if (!data) return;
+            activeShoutVer = version;
+            activeShoutCat = selectedCat;
 
             document.getElementById('version-tip-text').textContent = data.tip;
 
             const extra146 = document.getElementById('extra-146-blocks');
-            if (extra146) {
-                extra146.classList.toggle('hidden', version !== '146');
-            }
+            const extra136 = document.getElementById('extra-136-blocks');
+            if (extra146) extra146.classList.toggle('hidden', version !== '146');
+            if (extra136) extra136.classList.toggle('hidden', version !== '136');
 
             // Обновление стиля кнопок версий
             document.querySelectorAll('.ver-tab').forEach(btn => {
@@ -909,31 +1067,60 @@
                 }
             });
 
+            // Кнопки фильтрации по категориям
+            const filterContainer = document.getElementById('shout-category-filters');
+            const filterButtons = [
+                { id: 'all', label: `Все категории (${data.categories.reduce((acc, c) => acc + c.items.length, 0)})` },
+                ...data.categories.map((cat, idx) => ({ id: String(idx), label: cat.title }))
+            ];
+            filterContainer.innerHTML = filterButtons.map(f => {
+                const isActive = String(selectedCat) === f.id;
+                return `
+                    <button data-cat-filter="${f.id}" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${isActive ? 'bg-gold-500/20 text-gold-300 border-gold-500/60' : 'bg-pwbg-900 text-slate-400 border-slate-800 hover:text-gold-300'}">
+                        ${f.label}
+                    </button>
+                `;
+            }).join('');
+
+            filterContainer.querySelectorAll('.cat-filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => renderShouts(version, btn.dataset.catFilter));
+            });
+
+            // Вывод карточек кричалок со строгим счётчиком XX/79
             const container = document.getElementById('shouts-container');
-            container.innerHTML = data.categories.map((cat, catIdx) => `
-                <div class="fantasy-card rounded-2xl p-4 sm:p-5 border-l-4 ${cat.accent} space-y-3">
-                    <div class="flex flex-wrap items-center justify-between gap-2">
-                        <h3 class="text-sm sm:text-base font-bold text-gold-300 tracking-wide">${cat.title}</h3>
-                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider border ${cat.badgeClass}">${cat.badge}</span>
-                    </div>
-                    <div class="space-y-2.5">
-                        ${cat.items.map((text, itemIdx) => `
-                            <div class="p-3 sm:p-3.5 rounded-xl bg-pwbg-950/90 border border-slate-800/90 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:border-gold-500/35 transition">
-                                <div class="min-w-0 flex-1 space-y-1.5">
-                                    <div class="text-xs sm:text-sm text-slate-100 font-medium leading-relaxed break-words">${text}</div>
-                                    <div class="flex flex-wrap items-center gap-1.5">
-                                        <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border ${cat.badgeClass}">${cat.badge}</span>
-                                        <span class="px-2 py-0.5 rounded-md text-[11px] font-mono font-semibold bg-pwbg-800 text-slate-300 border border-slate-700">${text.length} симв.</span>
+            container.innerHTML = data.categories.map((cat, catIdx) => {
+                if (selectedCat !== 'all' && String(catIdx) !== String(selectedCat)) return '';
+                return `
+                    <div class="fantasy-card rounded-2xl p-4 sm:p-5 border-l-4 ${cat.accent} space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <h3 class="text-sm sm:text-base font-bold text-gold-300 tracking-wide">${cat.title}</h3>
+                            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider border ${cat.badgeClass}">${cat.badge}</span>
+                        </div>
+                        <div class="space-y-2.5">
+                            ${cat.items.map((text, itemIdx) => {
+                                const len = text.length;
+                                const lenClass = len <= PW_MAX_LEN
+                                    ? 'bg-emerald-500/15 text-emerald-400 border-emerald-500/35'
+                                    : 'bg-red-500/15 text-red-400 border-red-500/40';
+                                return `
+                                    <div class="p-3 sm:p-3.5 rounded-xl bg-pwbg-950/90 border border-slate-800/90 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:border-gold-500/35 transition">
+                                        <div class="min-w-0 flex-1 space-y-1.5">
+                                            <div class="text-xs sm:text-sm text-slate-100 font-medium leading-relaxed break-words">${text}</div>
+                                            <div class="flex flex-wrap items-center gap-1.5">
+                                                <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border ${cat.badgeClass}">${cat.badge}</span>
+                                                <span class="px-2 py-0.5 rounded-md text-[11px] font-mono font-bold border ${lenClass}">${len}/${PW_MAX_LEN}</span>
+                                            </div>
+                                        </div>
+                                        <button data-ver="${version}" data-cat="${catIdx}" data-item="${itemIdx}" class="shout-copy-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-md shrink-0">
+                                            Копировать
+                                        </button>
                                     </div>
-                                </div>
-                                <button data-ver="${version}" data-cat="${catIdx}" data-item="${itemIdx}" class="shout-copy-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-md shrink-0">
-                                    Копировать
-                                </button>
-                            </div>
-                        `).join('')}
+                                `;
+                            }).join('')}
+                        </div>
                     </div>
-                </div>
-            `).join('');
+                `;
+            }).join('');
 
             container.querySelectorAll('.shout-copy-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
@@ -943,36 +1130,59 @@
             });
         }
 
-        document.querySelectorAll('.ver-tab').forEach(btn => {
-            btn.addEventListener('click', () => renderShouts(btn.dataset.ver));
+        // Своя кричалка: живой счётчик XX/79
+        const customShoutInput = document.getElementById('custom-shout-input');
+        const customShoutCounter = document.getElementById('custom-shout-counter');
+        customShoutInput.addEventListener('input', () => {
+            const len = customShoutInput.value.length;
+            customShoutCounter.textContent = `${len}/${PW_MAX_LEN}`;
+            customShoutCounter.className = len <= PW_MAX_LEN
+                ? 'text-xs font-mono font-bold text-emerald-400'
+                : 'text-xs font-mono font-bold text-red-400';
         });
-        renderShouts('146');
+        document.getElementById('custom-shout-copy-btn').addEventListener('click', function () {
+            const val = customShoutInput.value.trim();
+            if (!val) {
+                showToast('Сначала введите текст кричалки');
+                return;
+            }
+            copyWithFeedback(this, val);
+        });
+
+        document.querySelectorAll('.ver-tab').forEach(btn => {
+            btn.addEventListener('click', () => renderShouts(btn.dataset.ver, 'all'));
+        });
+        renderShouts('146', 'all');
 
         // ==========================================
-        // 3. РАЗДЕЛ 2: ЧЕК-ЛИСТ ПОДГОТОВКИ (localStorage)
+        // 3. РАЗДЕЛ 2: ЧЕК-ЛИСТ ПОДГОТОВКИ ПЛА (localStorage)
         // ==========================================
-        const PREP_STORAGE_KEY = 'gbp_prep_checklist_v1';
+        const PREP_STORAGE_KEY = 'gbp_guide_prep_v1';
         const prepChecks = document.querySelectorAll('.prep-check');
 
         function loadPrepState() {
             try {
                 const saved = JSON.parse(localStorage.getItem(PREP_STORAGE_KEY) || '{}');
                 prepChecks.forEach(chk => {
-                    chk.checked = Boolean(saved[chk.dataset.prepId]);
+                    const id = chk.dataset.prepId;
+                    if (id && saved[id]) chk.checked = true;
                 });
-            } catch (e) {}
+            } catch (e) {
+                // Игнорируем ошибки доступа к localStorage
+            }
             updatePrepProgress();
         }
 
         function savePrepState() {
-            const state = {};
-            prepChecks.forEach(chk => {
-                state[chk.dataset.prepId] = chk.checked;
-            });
             try {
+                const state = {};
+                prepChecks.forEach(chk => {
+                    if (chk.dataset.prepId) state[chk.dataset.prepId] = chk.checked;
+                });
                 localStorage.setItem(PREP_STORAGE_KEY, JSON.stringify(state));
-            } catch (e) {}
-            updatePrepProgress();
+            } catch (e) {
+                // Игнорируем ошибки доступа к localStorage
+            }
         }
 
         function updatePrepProgress() {
@@ -982,12 +1192,20 @@
             document.getElementById('prep-progress-bar').style.width = `${(checked / total) * 100}%`;
         }
 
-        prepChecks.forEach(chk => chk.addEventListener('change', savePrepState));
-        document.getElementById('reset-prep-btn').addEventListener('click', () => {
-            prepChecks.forEach(chk => chk.checked = false);
-            savePrepState();
-            showToast('Чек-лист сброшен');
+        prepChecks.forEach(chk => {
+            chk.addEventListener('change', () => {
+                savePrepState();
+                updatePrepProgress();
+            });
         });
+
+        document.getElementById('reset-prep-btn').addEventListener('click', () => {
+            prepChecks.forEach(chk => { chk.checked = false; });
+            savePrepState();
+            updatePrepProgress();
+            showToast('Чек-лист ПЛа сброшен');
+        });
+
         loadPrepState();
 
         // ==========================================
@@ -995,61 +1213,67 @@
         // ==========================================
         const LOCATIONS = {
             center: {
-                name: 'Центр (Старт / ТП)',
-                bossSub: 'НПС-телепортеры и позиция 6-го страхующего',
+                id: 'center',
+                name: 'Центр (Старт / НПС-Телепорт)',
+                bossSub: 'Точка сбора и 6-й страхующий игрок',
                 difficulty: 'Координация',
                 diffClass: 'bg-gold-500/15 text-gold-300 border-gold-500/40',
                 dotColor: 'bg-gold-400 shadow-gold-400/50',
-                where: 'Точка старта данжа и НПС-телепортеры на все 5 стихий. Здесь стоит 6-й страхующий игрок и ждёт сообщений «ХЕЛП» в чат, чтобы мгновенно прыгнуть на помощь.',
-                classes: ['Прист', 'Танк', 'Сильный ДД'],
-                why: 'В пати 6 человек, а дорог 5. 6-й игрок страхует любую проседающую локацию, помогает перехватывать гидру или быстро раздамаживать пачку мобов.',
-                chatStr: 'Центр (6-й): стой у НПС-ТП, жди ХЕЛП в чат и сразу прыгай на нужный цвет!'
+                where: '6-й игрок стоит у НПС-телепортера в Центре (или помогает на Белой/Тёмной) и следит за чатом. При сигнале «ХЕЛП [Цвет]» сразу прыгает на подмогу.',
+                classes: ['Друид (чистка)', 'Прист', 'Танк', 'Сильный ДД'],
+                why: 'Дорог всего 5, а игроков в пати 6. Страхующий закрывает любые просадки на волнах и подменяет упавшего защитника.',
+                chatStr: 'Центр (6-й): стой у НПС-ТП, жди ХЕЛП в чат и прыгай помогать на просевший цвет!'
             },
             white: {
+                id: 'white',
                 name: 'Белая локация',
                 bossSub: 'Босс-генерал: Алая тень',
                 difficulty: 'Высокая динамика',
                 diffClass: 'bg-slate-200/15 text-slate-200 border-slate-300/40',
                 dotColor: 'bg-slate-200 shadow-slate-200/50',
-                where: 'Ближники, бегут быстро пачками по 3, короткая дорога. Вставайте в самом начале дороги подальше от Шуй Чжи.',
-                classes: ['Вар', 'Страж', 'Син'],
-                why: 'Нужно моментально перехватывать быстрые пачки в начале дороги и заливать их массами, пока они не добежали до НПС.',
-                chatStr: 'Белая: ТП Белая, встань в НАЧАЛЕ дороги! Ближники по 3, бей массами!'
+                where: 'Ближники бегут быстро пачками по 3 моба, дорога короткая. Встаньте в самом начале дороги подальше от Шуй Чжи.',
+                classes: ['Страж', 'Вар', 'Син'],
+                why: 'Нужен мощный АОЕ-урон (карусель Стража или массы Вара), чтобы быстро раскладывать пачки на подходе. Слабый игрок здесь не удержит волны.',
+                chatStr: 'Белая: ТП Белая, встань в НАЧАЛЕ дороги! Ближники по 3, бей массами, не у НПС!'
             },
             dark: {
+                id: 'dark',
                 name: 'Тёмная локация',
                 bossSub: 'Босс-генерал: Ловец душ',
-                difficulty: 'Чистка бафов',
+                difficulty: 'Опасна чисткой',
                 diffClass: 'bg-purple-500/15 text-purple-300 border-purple-500/40',
                 dotColor: 'bg-purple-500 shadow-purple-500/50',
-                where: 'Ближники, идут по одному, длинная дорога, могут чистить бафы.',
-                classes: ['Вар', 'Син', 'Плотный ДД'],
-                why: 'Чистка бафов опасна для «ватных» классов, поэтому здесь нужен живучий ДД с хорошим селф-дефом или самохилом.',
-                chatStr: 'Темная: ТП Темная, встань в НАЧАЛЕ дороги! Мобы чистят бафы, осторожно.'
+                where: 'Ближники идут по одному по длинной дороге, но умеют чистить бафы. Встаньте в начале дороги.',
+                classes: ['Вар', 'Син', 'Страж', 'Плотный ДД'],
+                why: 'Из-за снятия бафов сюда нужен живучий ДД, который уверенно держит удар и быстро убивает мобов даже на селфе.',
+                chatStr: 'Темная: ТП Темная, встань в НАЧАЛЕ дороги! Мобы чистят бафы, не бей у НПС.'
             },
             yellow: {
+                id: 'yellow',
                 name: 'Жёлтая локация',
                 bossSub: 'Босс-генерал: Тоскующий дракон',
-                difficulty: 'Дальники + шипы',
+                difficulty: 'Для дальников',
                 diffClass: 'bg-amber-500/15 text-amber-300 border-amber-500/40',
                 dotColor: 'bg-amber-400 shadow-amber-400/50',
-                where: 'Дальники, отбегают и вешают шипы, короткая дорога.',
+                where: 'Короткая дорога с дальниками, которые постоянно отбегают и вешают на себя шипы.',
                 classes: ['Маг', 'Лук', 'Шам', 'Дру', 'Мист'],
-                why: 'Ближники теряют время на беготню за отбегающими мобами и бьются об шипы, а дальники спокойно расстреливают их с места.',
+                why: 'Милишнику здесь больно из-за шипов и беготни за мобами. Дальник спокойно расстреливает их с места на подходе.',
                 chatStr: 'Желтая: ТП Желтая, встань в НАЧАЛЕ дороги! Дальники с шипами, бей с места.'
             },
             blue: {
+                id: 'blue',
                 name: 'Синяя локация',
                 bossSub: 'Босс-генерал: Краснозубый',
                 difficulty: 'Комфортная',
                 diffClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
                 dotColor: 'bg-sky-400 shadow-sky-400/50',
-                where: 'Дальники, длинная дорога, идут спокойно.',
-                classes: ['Маг', 'Лук', 'Дру', 'Шам'],
-                why: 'Дальний бой позволяет быстро и безопасно зачищать мобов ещё на подходе, далеко от Шуй Чжи.',
-                chatStr: 'Синяя: ТП Синяя, встань в НАЧАЛЕ дороги! Спокойные дальники, бей заранее.'
+                where: 'Длинная спокойная дорога с мобами-дальниками.',
+                classes: ['Маг', 'Лук', 'Дру', 'Шам', 'Мист'],
+                why: 'Вторая идеальная локация для дальника: мобы идут размеренно, их удобно перехватывать и заливать далеко от Шуй Чжи.',
+                chatStr: 'Синяя: ТП Синяя, встань в НАЧАЛЕ дороги! Спокойные дальники, не бей у НПС.'
             },
             red: {
+                id: 'red',
                 name: 'Красная локация',
                 bossSub: 'Босс-генерал: Яростный дух',
                 difficulty: 'Самая простая',
@@ -1102,8 +1326,8 @@
 
             document.getElementById('loc-chat-preview').textContent = data.chatStr;
             const lenEl = document.getElementById('loc-chat-len');
-            lenEl.textContent = `${data.chatStr.length}/80`;
-            lenEl.className = data.chatStr.length <= 80 ? 'font-mono text-emerald-400 font-semibold' : 'font-mono text-red-400 font-semibold';
+            lenEl.textContent = `${data.chatStr.length}/${PW_MAX_LEN}`;
+            lenEl.className = data.chatStr.length <= PW_MAX_LEN ? 'font-mono text-emerald-400 font-semibold' : 'font-mono text-red-400 font-semibold';
         }
 
         document.querySelectorAll('.map-node, .loc-pill').forEach(el => {
@@ -1210,13 +1434,13 @@
 
             document.getElementById('pw-chat-lines').innerHTML = pwLines.map((line, idx) => {
                 const len = line.text.length;
-                const lenColor = len <= 80 ? 'text-emerald-400' : 'text-red-400';
+                const lenColor = len <= PW_MAX_LEN ? 'text-emerald-400' : 'text-red-400';
                 return `
                     <div class="p-3 rounded-xl bg-pwbg-950 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
                         <div class="min-w-0 flex-1">
                             <div class="flex items-center justify-between sm:justify-start gap-2 mb-1">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">${line.title}</span>
-                                <span class="text-[11px] font-mono font-bold ${lenColor}">${len}/80</span>
+                                <span class="text-[11px] font-mono font-bold ${lenColor}">${len}/${PW_MAX_LEN}</span>
                             </div>
                             <div class="text-xs sm:text-sm font-mono text-slate-100 break-words">${line.text}</div>
                         </div>
