@@ -769,12 +769,69 @@
         <section id="boss" class="scroll-mt-24 space-y-6 pb-8">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div>
-                    <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-red-400">6. Финал — Кровавый Ло</h2>
-                    <p class="text-sm text-slate-400 mt-1">Появляется после убийства всех 5 генералов. Потяните ползунок ХП, чтобы проверить тайминг чистки</p>
+                    <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-red-400">6. Финал — Кровавый Ло (и его копии)</h2>
+                    <p class="text-sm text-slate-400 mt-1">Появляется после убийства 5 генералов. Потяните ползунок ХП, чтобы увидеть тайминги копий и Ярости</p>
                 </div>
-                <button onclick="copyWithFeedback(this, 'На 20% ХП Ло бафнется на ярость — СРАЗУ чистка! Без чистки юзаем иммунки!')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-red-600 hover:bg-red-500 text-white transition shadow-lg shadow-red-900/30 shrink-0">
-                    Копировать макрос в чат PW (73/79)
-                </button>
+                <div class="flex flex-wrap gap-2 shrink-0">
+                    <button onclick="copyWithFeedback(this, 'Ло: бьем ПЛАВНО! Вылезла копия — стоп по Ло, станим и сливаем копию!')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-amber-600 hover:bg-amber-500 text-pwbg-950 transition shadow-lg">
+                        Макрос: Копии (68/80)
+                    </button>
+                    <button onclick="copyWithFeedback(this, 'На 20% ХП Ло бафнется на ярость — СРАЗУ чистка! Без чистки юзаем иммунки!')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-red-600 hover:bg-red-500 text-white transition shadow-lg shadow-red-900/30">
+                        Макрос: 20% Ярость (73/80)
+                    </button>
+                </div>
+            </div>
+
+            <!-- ГЛАВНЫЙ БЛОК: Почему вылезает много копий и что делать -->
+            <div class="fantasy-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-red-500 space-y-4">
+                <div class="flex items-start gap-3">
+                    <div class="p-2 rounded-xl bg-red-500/20 text-red-400 shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-base sm:text-lg font-extrabold text-red-300">Откуда берётся толпа копий и почему пати вайпается?</h3>
+                        <p class="text-xs sm:text-sm text-slate-200 mt-1 leading-relaxed">
+                            По мере падения ХП Кровавый Ло призывает <strong>уменьшенные копии 5 генералов</strong> прямо возле тех, кто его бьёт (при пуле и примерно каждые 20% ХП: <strong>80% → 60% → 40% → 20%</strong>). Если влить в босса весь урон сразу, но не убить его мгновенно — <strong>вылезут сразу 3–4 копии одновременно</strong>, босс кинет рут, порезку пения/аспд и чистку бафов (особенно опасна копия Краснозубого), и вся пати ляжет.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Два способа убийства -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-4 rounded-xl bg-pwbg-900/95 border border-emerald-500/40 space-y-2">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Способ 1: Спокойный (по механике)</span>
+                            <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/15 text-emerald-300">1.3.6 и средние 1.4.6</span>
+                        </div>
+                        <ol class="text-xs sm:text-sm text-slate-200 space-y-1.5 list-decimal list-inside leading-relaxed">
+                            <li><strong>Бьём Ло плавно</strong> (без резкого бурста в начале).</li>
+                            <li>Как только вылезла копия — <strong>стоп-дамаг по Ло!</strong></li>
+                            <li>Сразу ловим копию в <strong>стан / шарик</strong> (иначе она бафнется на порезку автошота) и быстро сливаем.</li>
+                            <li>Танк держит Ло на себе, пати снова бьёт босса до следующей копии.</li>
+                            <li>На <strong>20% ХП (~1кк)</strong> вылезет последняя копия + Ярость → друид кидает <strong>Изгнание</strong>, все жмут 3 чи + драки + иммунки и добивают Ло.</li>
+                        </ol>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-pwbg-900/95 border border-gold-500/40 space-y-2">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs font-bold uppercase tracking-wider text-gold-300">Способ 2: Шот за 5–10 секунд</span>
+                            <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-gold-500/15 text-gold-300">Сильные пати 1.4.6</span>
+                        </div>
+                        <ol class="text-xs sm:text-sm text-slate-200 space-y-1.5 list-decimal list-inside leading-relaxed">
+                            <li>Подходит, если в пати сильные ДД (р8р / Нирвана / Морай +9..12).</li>
+                            <li>До удара набиваем 3 чи, встаём плотно, готовим <strong>драки Вара + рану Дру + дебафы</strong>.</li>
+                            <li>По команде ПЛа все жмут <strong>3 чи → иммунку (6 или 12 сек)</strong> и вливают максимум урона в Ло.</li>
+                            <li>Копии появятся, но под иммункой не смогут убить пати — босс падает за несколько секунд.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Памятка про отличающуюся копию / жёлтого моба -->
+                <div class="p-3.5 rounded-xl bg-purple-950/35 border border-purple-500/40 text-xs sm:text-sm text-purple-100/95 leading-relaxed">
+                    <strong class="text-purple-300">Если появились цветные/одинаковые воплощения:</strong> в некоторых сборках при фразе в чат босс вешает неуязвимость и призывает группу копий (2 одинаковых + 1 отличающееся, либо красные + 1 жёлтое). <strong>Убивать нужно ТОЛЬКО отличающуюся (жёлтую) копию</strong> за 20 секунд — остальные (красные) бить нельзя!
+                </div>
             </div>
 
             <div id="boss-panel" class="fantasy-card rounded-2xl p-6 sm:p-8 border border-red-900/50 transition-all duration-300 space-y-6">
@@ -789,21 +846,23 @@
                         <div>
                             <div class="flex flex-wrap items-center gap-2.5">
                                 <h3 class="font-fantasy text-2xl font-bold text-slate-100">Кровавый Ло</h3>
-                                <span id="boss-status-badge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">Обычная фаза</span>
+                                <span id="boss-status-badge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">Старт боя</span>
                             </div>
-                            <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Стандартный раздамаг • На 20% ХП баф на Ярость</p>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Копии каждые ~20% ХП • Чистка Ярости на 20% ХП</p>
                         </div>
                     </div>
 
-                    <div class="flex flex-wrap gap-2">
-                        <button onclick="setBossHp(100)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-pwbg-800 hover:bg-pwbg-700 text-slate-200 border border-slate-700 transition">100%</button>
-                        <button onclick="setBossHp(25)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-950/70 hover:bg-amber-900/70 text-amber-200 border border-amber-500/40 transition">25% Внимание</button>
-                        <button onclick="setBossHp(20)" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-red-900/70 hover:bg-red-800 text-red-100 border border-red-500/70 transition">20% ЯРОСТЬ!</button>
-                        <button onclick="setBossHp(0)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-900/50 hover:bg-emerald-800/70 text-emerald-200 border border-emerald-500/40 transition">0% Победа</button>
+                    <div class="flex flex-wrap gap-1.5">
+                        <button onclick="setBossHp(100)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-pwbg-800 hover:bg-pwbg-700 text-slate-200 border border-slate-700 transition">100% Пул</button>
+                        <button onclick="setBossHp(80)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-sky-950/70 hover:bg-sky-900/70 text-sky-200 border border-sky-500/40 transition">80% Копия</button>
+                        <button onclick="setBossHp(60)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-purple-950/70 hover:bg-purple-900/70 text-purple-200 border border-purple-500/40 transition">60% Копия</button>
+                        <button onclick="setBossHp(40)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-amber-950/70 hover:bg-amber-900/70 text-amber-200 border border-amber-500/40 transition">40% Копия</button>
+                        <button onclick="setBossHp(20)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-red-900/70 hover:bg-red-800 text-red-100 border border-red-500/70 transition">20% ЯРОСТЬ!</button>
+                        <button onclick="setBossHp(0)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-900/50 hover:bg-emerald-800/70 text-emerald-200 border border-emerald-500/40 transition">0% Победа</button>
                     </div>
                 </div>
 
-                <!-- Симулятор ХП -->
+                <!-- Симулятор ХП с отметками копий и ярости -->
                 <div class="space-y-3">
                     <div class="flex justify-between text-xs sm:text-sm font-semibold">
                         <span class="text-slate-400">Здоровье Кровавого Ло</span>
@@ -812,6 +871,11 @@
 
                     <div class="relative h-8 w-full bg-pwbg-950 rounded-xl overflow-hidden border border-slate-800 shadow-inner">
                         <div id="boss-hp-fill" class="h-full bg-gradient-to-r from-red-800 via-red-600 to-rose-500 transition-all duration-200" style="width: 100%;"></div>
+                        <!-- Отметки призыва копий -->
+                        <div class="absolute top-0 bottom-0 left-[80%] w-0.5 bg-sky-300/75 z-10"></div>
+                        <div class="absolute top-0 bottom-0 left-[60%] w-0.5 bg-purple-300/75 z-10"></div>
+                        <div class="absolute top-0 bottom-0 left-[40%] w-0.5 bg-amber-300/75 z-10"></div>
+                        <!-- Отметка 20% Ярость -->
                         <div class="absolute top-0 bottom-0 left-[20%] w-0.5 bg-gold-300 z-10 shadow-[0_0_8px_#f5dc93]"></div>
                         <div class="absolute top-1.5 left-[20%] translate-x-1.5 text-[10px] font-extrabold text-gold-300 uppercase tracking-wider z-10 drop-shadow">
                             20% Ярость
@@ -823,17 +887,17 @@
 
                 <!-- Описание текущей фазы -->
                 <div id="boss-phase-box" class="rounded-xl p-5 bg-pwbg-900/90 border border-slate-800 transition-all duration-300">
-                    <h4 id="boss-phase-title" class="font-bold text-gold-300 text-base sm:text-lg mb-1.5">Фаза 100% — 26%: Стандартный раздамаг</h4>
+                    <h4 id="boss-phase-title" class="font-bold text-gold-300 text-base sm:text-lg mb-1.5">Фаза 100% (Пул): Первая копия у агрящего</h4>
                     <p id="boss-phase-desc" class="text-sm text-slate-300 leading-relaxed">
-                        Стандартный раздамаг, драки, вспышки 3 чи. Танк держит агр, прист (если есть) ставит сферу.
+                        При первом ударе рядом с тем, кто сагрил Ло, появится первая мини-копия. Сразу станьте и убивайте её, не спешите сносить ХП самому Ло!
                     </p>
                 </div>
 
                 <!-- Тактика без друида -->
                 <div class="p-5 rounded-xl bg-amber-950/25 border border-amber-500/40 space-y-2">
-                    <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Тактика без друида</div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Тактика без друида (на 20% ХП)</div>
                     <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                        Если в пати нет друида, используйте <strong>пуху с абилкой снятия бафов</strong> (чисткой). Если чистки нет вообще — на 22–25% ХП накопите чи, а при бафе на 20% переживайте ярость через <strong>иммунки (6/12 сек), 3 чи и уверенность / чистую сферу на джинне</strong>, максимально быстро добивая босса под драки.
+                        Если в пати нет друида, используйте <strong>пуху с абилкой снятия бафов</strong> (чисткой). Если чистки нет вообще — на 22–25% ХП убейте текущую копию, накопите чи, а на 20% прожимайте <strong>иммунки (6/12 сек), 3 чи и уверенность / чистую сферу на джинне</strong>, максимально быстро добивая босса под драки.
                     </p>
                 </div>
             </div>
@@ -895,7 +959,7 @@
         // ==========================================
         // 2. РАЗДЕЛ 1: КРИЧАЛКИ В МИР И ГОРН (1.4.6 / 1.3.6)
         // ==========================================
-        const PW_MAX_LEN = 80;
+        const PW_MAX_LEN = 79;
 
         const SHOUTS_DATA = {
             '146': {
@@ -907,12 +971,11 @@
                         badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
                         accent: 'border-l-gold-400',
                         items: [
-                            'В ГБП до Ло +5 и + чистка! ТП знать не надо, распишу. Шифт в ПМ и Профу',
-                            'В ГБП фулл до Ло +ДД + чистка! ТП знать не надо, распишу. Шифт в ПМ и Профу',
-                            'ГБП фулл до Ло бодрые ДД! ТП не надо знать, дам знать куда тп. Шифт в ПМ и Профу',
-                            'В ГБП до Ло (титулы/фарм) +ДД +чистка. Миражи с меня, шифт в ПМ и Профу',
-                            'ГБП фулл до Ло +ДД (прист не нужен). По ТП проведу, шифт пухи в ПМ и Профу',
-                            'В ГБП до Ло +ДД с уроном! Карту ТП скину, не вайпнемся. Шифт в ПМ и Профу'
+                            'В ГБП фулл до Ло +ДД +чистка! ТП знать не надо, распишу. Профу и Шифт в ПМ',
+                            'ГБП фулл до Ло +бодрые ДД! ТП не надо знать, дам карту. Профу и Шифт в ПМ',
+                            'В ГБП до Ло (титулы/фарм) +ДД +чистка. Миражи с меня, Профу и Шифт в ПМ',
+                            'ГБП фулл до Ло +ДД (прист не нужен). По ТП проведу, Профу и Шифт пухи в ПМ',
+                            'В ГБП до Ло +ДД с уроном! Карту ТП скину, не вайпнемся. Профу и Шифт в ПМ'
                         ]
                     },
                     {
@@ -921,10 +984,10 @@
                         badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
                         accent: 'border-l-amber-400',
                         items: [
-                            'В ГБП до Ло +сильные ДД (р8р/нирвана/морай) на сложные локи! Шифт и Профу',
+                            'В ГБП до Ло +сильные ДД (р8р/нирвана/морай) на сложные локи! Шифт В ПМ',
                             'ГБП до Ло +мощный масс-ДД (Страж/Вар) на Белую и старт! Шифт в ПМ',
-                            'В ГБП фулл до Ло +2 крепких ДД +чистка! По ТП распишу, шифт в ПМ и Профу',
-                            'ГБП до Ло +топ ДД на Белую/Тёмную! Миражи мои, ТП дам. Шифт в ПМ и Профу'
+                            'В ГБП фулл до Ло +2 крепких ДД +чистка! По ТП распишу, шифт в ПМ',
+                            'ГБП до Ло +топ ДД на Белую/Тёмную! Миражи мои, ТП дам. Шифт в ПМ'
                         ]
                     },
                     {
@@ -933,7 +996,7 @@
                         badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
                         accent: 'border-l-sky-400',
                         items: [
-                            'В ГБП до Ло +Страж/Вар на Белую и летим! ТП знать не надо, шифт',
+                            'В ГБП до Ло +Страж/Вар на Белую и летим! ТП знать не надо, шифт в ПМ',
                             'ГБП фулл до Ло +дальник (Маг/Лук/Шам) на Жёлтую/Синюю! Шифт в ПМ',
                             'В ГБП до Ло +чистка (Дру или пуха) и старт! Миражи есть, + в ПМ',
                             'ГБП до Ло +1 любой ДД и старт! Знать ТП не надо, всё распишу. +',
@@ -987,8 +1050,8 @@
                         items: [
                             'В ГБП фулл до Ло +Танк +Прист +Вар +Дру +ДД! Миражи есть, + в ПМ',
                             'ГБП до Ло +Танк +Прист +Вар +Дру +Маг/Лук. ТП знать не надо! + ПМ',
-                            'В ГБП до Ло (титулы/фарм) +все профы 95+! Карту ТП скину, + в ПМ и Профу',
-                            'ГБП фулл до Ло +Танк +Прист +ДД! Миражи с меня, по ТП распишу. + в ПМ'
+                            'В ГБП до Ло (титулы/фарм) +все профы 95+! Карту ТП скину, + в ПМ',
+                            'ГБП фулл до Ло +Танк +Прист +ДД! Миражи с меня, по ТП распишу. +'
                         ]
                     },
                     {
@@ -1024,7 +1087,7 @@
                         accent: 'border-l-purple-400',
                         items: [
                             'В ГБП до Ло +любые 90+ (очень ждём Приста и Танка)! ТП дам, + ПМ',
-                            'ГБП до Ло (титулы) +все 90+! Знать ТП не надо, всё распишу. + ПМ и Профу',
+                            'ГБП до Ло (титулы) +все 90+! Знать ТП не надо, всё распишу. + ПМ',
                             'В ГБП до Ло +ВСЕ! Миражи с меня, есть удобная карта ТП. + в ПМ'
                         ]
                     },
@@ -1035,7 +1098,7 @@
                         accent: 'border-l-red-400',
                         items: [
                             'ГБП фулл до Ло +Танк +Прист +Дру +ДД! Миражи мои, ТП распишу! + ПМ',
-                            'В ГБП до Ло +все профы! Дам гайд по ТП, без вайпов! + в ПМ и Профу'
+                            'В ГБП до Ло (1.3.6) +все профы! Дам гайд по ТП, без вайпов! + в ПМ'
                         ]
                     }
                 ]
@@ -1527,14 +1590,64 @@
         renderPartySlots();
 
         // ==========================================
-        // 6. РАЗДЕЛ 5: 5 ГЕНЕРАЛОВ (КЛИКАБЕЛЬНЫЕ КАРТОЧКИ)
+        // 6. РАЗДЕЛ 5: 5 ГЕНЕРАЛОВ (ПОЭТАПНЫЙ ПОРЯДОК 1 → 5)
         // ==========================================
         const GENERALS = [
-            { id: 'white',  colorName: 'Белая',   boss: 'Алая тень',         border: 'border-t-slate-300',  badge: 'text-slate-200',  mechanics: 'Быстрые физ-атаки и АОЕ. Танк держит, ДД заливают под драки.' },
-            { id: 'dark',   colorName: 'Тёмная',  boss: 'Ловец душ',         border: 'border-t-purple-500', badge: 'text-purple-400', mechanics: 'Чистит бафы! Перед пулом перебафайтесь, держите защитные скиллы.' },
-            { id: 'yellow', colorName: 'Жёлтая',  boss: 'Тоскующий дракон',  border: 'border-t-amber-400',  badge: 'text-amber-400',  mechanics: 'Станы и сильное АОЕ. Разворачивайте босса от пати.' },
-            { id: 'blue',   colorName: 'Синяя',   boss: 'Краснозубый',       border: 'border-t-sky-400',    badge: 'text-sky-400',    mechanics: 'Маг-АОЕ и раскол. Дальникам стоять на максимальной дистанции.' },
-            { id: 'red',    colorName: 'Красная', boss: 'Яростный дух',      border: 'border-t-red-500',    badge: 'text-red-400',    mechanics: 'Физ-АОЕ, самый простой генерал. Убедитесь, что убиты все мобы по дороге.' }
+            {
+                id: 'red',
+                step: 'Шаг 1',
+                colorName: 'Красная',
+                boss: 'Яростный дух',
+                border: 'border-t-red-500',
+                badge: 'text-red-400',
+                stepBg: 'bg-red-500/20 text-red-300 border-red-500/40',
+                whyOrder: 'Разминка: самый простой генерал. Проверяем сыгранность и убиваем ВСЕХ мобов на дороге.',
+                mechanics: 'Физ-АОЕ, легко держится танком и заливается под драки.'
+            },
+            {
+                id: 'blue',
+                step: 'Шаг 2',
+                colorName: 'Синяя',
+                boss: 'Краснозубый',
+                border: 'border-t-sky-400',
+                badge: 'text-sky-400',
+                stepBg: 'bg-sky-500/20 text-sky-300 border-sky-500/40',
+                whyOrder: 'Идём по кругу без лишней беготни. Проверяйте дальников позади, чтобы не пропустить моба.',
+                mechanics: 'Маг-АОЕ и раскол. Дальникам стоять на максимальной дистанции.'
+            },
+            {
+                id: 'yellow',
+                step: 'Шаг 3',
+                colorName: 'Жёлтая',
+                boss: 'Тоскующий дракон',
+                border: 'border-t-amber-400',
+                badge: 'text-amber-400',
+                stepBg: 'bg-amber-500/20 text-amber-300 border-amber-500/40',
+                whyOrder: 'Третья точка по кругу — экватор зачистки генералов.',
+                mechanics: 'Станы и сильное АОЕ. Танк разворачивает босса от пати.'
+            },
+            {
+                id: 'dark',
+                step: 'Шаг 4',
+                colorName: 'Тёмная',
+                boss: 'Ловец душ',
+                border: 'border-t-purple-500',
+                badge: 'text-purple-400',
+                stepBg: 'bg-purple-500/20 text-purple-300 border-purple-500/40',
+                whyOrder: 'ВАЖНО бить 4-м, а не 5-м! Он снимает бафы — после него успеете перебафаться до Ло.',
+                mechanics: 'Чистит бафы! Перед пулом перебафайтесь, держите защитные скиллы.'
+            },
+            {
+                id: 'white',
+                step: 'Шаг 5 (Финал)',
+                colorName: 'Белая',
+                boss: 'Алая тень',
+                border: 'border-t-slate-300',
+                badge: 'text-slate-200',
+                stepBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+                whyOrder: 'Идеальный последний генерал: бафы не чистит, а на месте её смерти сразу появляется НПС-ТП на Кровавого Ло!',
+                mechanics: 'Быстрые физ-атаки и АОЕ. Сразу после смерти жмём НПС и летим к Ло.'
+            }
         ];
 
         const killedGenerals = new Set();
@@ -1545,13 +1658,17 @@
                 const isDone = killedGenerals.has(g.id);
                 return `
                     <div data-gen="${g.id}" class="gen-card cursor-pointer select-none p-4 rounded-xl border border-t-4 ${g.border} ${isDone ? 'bg-emerald-950/35 border-emerald-500/60' : 'bg-pwbg-900/90 border-slate-800 hover:border-gold-500/40'} flex flex-col justify-between gap-3 transition">
-                        <div>
-                            <div class="flex items-center justify-between gap-2 mb-1">
-                                <span class="text-xs font-bold uppercase ${g.badge}">${g.colorName}</span>
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider border ${g.stepBg}">${g.step}</span>
                                 <span class="text-xs font-bold ${isDone ? 'text-emerald-400' : 'text-slate-500'}">${isDone ? 'Убит ✓' : 'Жив'}</span>
                             </div>
-                            <h4 class="font-bold text-slate-100 text-base">${g.boss}</h4>
-                            <p class="text-xs text-slate-400 mt-2 leading-relaxed">${g.mechanics}</p>
+                            <div>
+                                <div class="text-[11px] font-bold uppercase ${g.badge}">${g.colorName}</div>
+                                <h4 class="font-bold text-slate-100 text-base">${g.boss}</h4>
+                            </div>
+                            <p class="text-[11px] text-amber-200/90 leading-snug bg-pwbg-950/70 p-2 rounded-lg border border-slate-800/80">${g.whyOrder}</p>
+                            <p class="text-xs text-slate-400 leading-relaxed">${g.mechanics}</p>
                         </div>
                         <div class="pt-2.5 border-t border-slate-800/80 text-xs font-semibold ${isDone ? 'text-emerald-300' : 'text-slate-400'}">
                             ${isDone ? 'Нажмите, чтобы снять отметку' : 'Нажмите, когда убьёте'}
@@ -1610,29 +1727,50 @@
                 phaseBox.className = 'rounded-xl p-5 bg-emerald-950/35 border border-emerald-500/50 transition-all duration-300';
                 phaseTitle.textContent = 'Кровавый Ло повержен!';
                 phaseTitle.className = 'font-bold text-emerald-300 text-base sm:text-lg mb-1.5';
-                phaseDesc.innerHTML = 'Отличная работа! Собирайте лут, сдавайте квесты и забирайте титулы.';
+                phaseDesc.innerHTML = 'Отличная работа! Собирайте лут, сдавайте квесты и забирайте титулы (включая «Крепкий орешек»).';
             } else if (hp <= 20) {
                 bossPanel.classList.add('enrage-active');
-                bossBadge.textContent = 'ЯРОСТЬ! СРОЧНО ЧИСТКА!';
+                bossBadge.textContent = 'ЯРОСТЬ + ПОСЛЕДНЯЯ КОПИЯ!';
                 bossBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-600 text-white animate-pulse';
                 phaseBox.className = 'rounded-xl p-5 bg-red-950/60 border border-red-500/80 transition-all duration-300';
-                phaseTitle.textContent = '⚠️ БОСС БАФНУЛСЯ НА ЯРОСТЬ! СРОЧНО ЧИСТКА (Изгнание / пуха с чисткой)!';
+                phaseTitle.textContent = '⚠️ 20% ХП: ЯРОСТЬ + ЧИСТКА БАФОВ + ПОСЛЕДНЯЯ КОПИЯ!';
                 phaseTitle.className = 'font-bold text-red-300 text-base sm:text-lg mb-1.5';
-                phaseDesc.innerHTML = 'Друид моментально кидает <strong>Изгнание</strong> (или снимайте пухой с чисткой). Остальные при необходимости жмут иммунки/3чи и добивают босса.';
+                phaseDesc.innerHTML = 'Друид моментально кидает <strong>Изгнание</strong> (или снимайте пухой с чисткой). Вся пати жмёт <strong>3 чи + драки + иммунки</strong> и максимально быстро добивает Ло!';
             } else if (hp <= 25) {
                 bossBadge.textContent = 'ПРИГОТОВИТЬ ЧИСТКУ!';
                 bossBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/25 text-amber-200 border border-amber-400/50';
                 phaseBox.className = 'rounded-xl p-5 bg-amber-950/35 border border-amber-500/50 transition-all duration-300';
-                phaseTitle.textContent = 'Фаза 25% — 21%: ПРИГОТОВИТЬ ЧИСТКУ! Друиду держать Изгнание наготове';
+                phaseTitle.textContent = 'Фаза 25% — 21%: Добить копии и подготовить чистку!';
                 phaseTitle.className = 'font-bold text-amber-300 text-base sm:text-lg mb-1.5';
-                phaseDesc.innerHTML = 'Совсем скоро 20% ХП — друид держит палец на <strong>Изгнании</strong>. Если идёте без друида, подготовьте иммунки, 3 чи и джинна.';
+                phaseDesc.innerHTML = 'Зачистите все живые копии, подкопите чи. Друид держит палец на <strong>Изгнании</strong>. На 20% пойдёт финальный рывок под иммунками.';
+            } else if (hp <= 45) {
+                bossBadge.textContent = 'Призыв копии (~40%)';
+                bossBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40';
+                phaseBox.className = 'rounded-xl p-5 bg-amber-950/25 border border-amber-500/40 transition-all duration-300';
+                phaseTitle.textContent = 'Фаза ~40% ХП: Стоп-дамаг по Ло — убиваем копию!';
+                phaseTitle.className = 'font-bold text-amber-300 text-base sm:text-lg mb-1.5';
+                phaseDesc.innerHTML = 'Появляется очередная копия генерала. <strong>Остановитесь бить Ло</strong>, поймайте копию в стан/шарик (чтобы не повесила анти-автошот) и быстро убейте её.';
+            } else if (hp <= 65) {
+                bossBadge.textContent = 'Копия / Воплощения (~60%)';
+                bossBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-purple-500/20 text-purple-300 border border-purple-500/40';
+                phaseBox.className = 'rounded-xl p-5 bg-purple-950/25 border border-purple-500/40 transition-all duration-300';
+                phaseTitle.textContent = 'Фаза ~60% ХП: Опасный этап (копии / чистка)!';
+                phaseTitle.className = 'font-bold text-purple-300 text-base sm:text-lg mb-1.5';
+                phaseDesc.innerHTML = 'Убиваем вылезшую копию генерала (осторожно с копией Краснозубого — она <strong>массово чистит бафы</strong>!). Если босс стал неуязвим и призвал 3 воплощения — бейте только отличающееся.';
+            } else if (hp <= 85) {
+                bossBadge.textContent = 'Призыв копии (~80%)';
+                bossBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-500/40';
+                phaseBox.className = 'rounded-xl p-5 bg-sky-950/25 border border-sky-500/40 transition-all duration-300';
+                phaseTitle.textContent = 'Фаза ~80% ХП: Стоп-дамаг по Ло — сливаем копию!';
+                phaseTitle.className = 'font-bold text-sky-300 text-base sm:text-lg mb-1.5';
+                phaseDesc.innerHTML = 'Если использовали раскол (20%), вторая копия вылезет почти сразу. Станим её в шарик/стан, убиваем, затем плавно продолжаем бить Ло.';
             } else {
-                bossBadge.textContent = 'Обычная фаза';
+                bossBadge.textContent = 'Старт боя (100%)';
                 bossBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30';
                 phaseBox.className = 'rounded-xl p-5 bg-pwbg-900/90 border border-slate-800 transition-all duration-300';
-                phaseTitle.textContent = 'Фаза 100% — 26%: Стандартный раздамаг';
+                phaseTitle.textContent = 'Фаза 100% (Пул): Первая копия у агрящего';
                 phaseTitle.className = 'font-bold text-gold-300 text-base sm:text-lg mb-1.5';
-                phaseDesc.innerHTML = 'Стандартный раздамаг, драки, вспышки 3 чи. Танк держит агр, прист (если есть) ставит сферу.';
+                phaseDesc.innerHTML = 'При первом ударе рядом с тем, кто сагрил Ло, появится первая мини-копия. Сразу станьте и убивайте её, не спешите сносить ХП самому Ло (если только ваша пати не шотает босса за 5–10 сек под иммунками)!';
             }
         }
 
