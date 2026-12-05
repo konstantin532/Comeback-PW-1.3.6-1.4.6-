@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ГБП: Полный гайд до Кровавого Ло — PW 1.4.6 / Comeback PW</title>
+    <title>ГБП: Полный гайд до Кровавого Ло — Comeback PW 1.4.6 / 1.3.6</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter & Cinzel -->
@@ -21,16 +21,16 @@
                     },
                     colors: {
                         pwbg: {
-                            950: '#0b0e14',
+                            950: '#0a0d13',
                             900: '#10151f',
-                            800: '#171e2c',
-                            700: '#212a3d',
+                            800: '#161d2b',
+                            700: '#202a3d',
                         },
                         gold: {
-                            300: '#f3d98b',
+                            300: '#f5dc93',
                             400: '#e2be58',
                             500: '#d4af37',
-                            600: '#a88620',
+                            600: '#a6821c',
                         }
                     }
                 }
@@ -40,24 +40,24 @@
 
     <style>
         body {
-            background-color: #0b0e14;
+            background-color: #0a0d13;
             background-image:
-                radial-gradient(circle at 12% 8%, rgba(212, 175, 55, 0.08) 0%, transparent 42%),
-                radial-gradient(circle at 88% 28%, rgba(168, 85, 247, 0.06) 0%, transparent 42%),
-                radial-gradient(circle at 50% 92%, rgba(239, 68, 68, 0.07) 0%, transparent 45%);
+                radial-gradient(circle at 12% 6%, rgba(212, 175, 55, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 88% 24%, rgba(168, 85, 247, 0.06) 0%, transparent 42%),
+                radial-gradient(circle at 50% 94%, rgba(239, 68, 68, 0.07) 0%, transparent 45%);
             color: #e2e8f0;
             overflow-x: hidden;
         }
 
         ::-webkit-scrollbar { width: 8px; height: 8px; }
-        ::-webkit-scrollbar-track { background: #0b0e14; }
-        ::-webkit-scrollbar-thumb { background: #263147; border-radius: 4px; }
+        ::-webkit-scrollbar-track { background: #0a0d13; }
+        ::-webkit-scrollbar-thumb { background: #26324a; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #d4af37; }
 
         .fantasy-card {
-            background: linear-gradient(150deg, rgba(23, 30, 44, 0.94), rgba(13, 17, 25, 0.97));
+            background: linear-gradient(150deg, rgba(22, 29, 43, 0.94), rgba(12, 16, 24, 0.97));
             border: 1px solid rgba(212, 175, 55, 0.24);
-            box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+            box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.04);
             transition: border-color 0.25s ease, box-shadow 0.25s ease;
         }
         .fantasy-card:hover {
@@ -88,12 +88,12 @@
                 border-color: rgba(239, 68, 68, 0.85);
             }
             50% {
-                box-shadow: 0 0 34px rgba(239, 68, 68, 0.85), inset 0 0 22px rgba(239, 68, 68, 0.4);
+                box-shadow: 0 0 36px rgba(239, 68, 68, 0.9), inset 0 0 24px rgba(239, 68, 68, 0.42);
                 border-color: rgba(248, 113, 113, 1);
             }
         }
         .enrage-active {
-            animation: enragePulse 1.3s ease-in-out infinite;
+            animation: enragePulse 1.25s ease-in-out infinite;
         }
 
         input[type=range].boss-slider {
@@ -108,9 +108,9 @@
             height: 22px;
             width: 22px;
             border-radius: 50%;
-            background: #f3d98b;
+            background: #f5dc93;
             border: 3px solid #7f1d1d;
-            box-shadow: 0 0 12px rgba(243, 217, 139, 0.85);
+            box-shadow: 0 0 12px rgba(245, 220, 147, 0.85);
             margin-top: -7px;
         }
         input[type=range].boss-slider::-webkit-slider-runnable-track {
@@ -123,8 +123,8 @@
 <body class="antialiased selection:bg-gold-500/30 selection:text-gold-300">
 
     <!-- Всплывающее уведомление (Toast) -->
-    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
-        <div class="flex items-center gap-3 bg-pwbg-800 border border-gold-500/70 text-gold-300 px-5 py-3.5 rounded-xl shadow-2xl">
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="flex items-center gap-3 bg-pwbg-800 border border-gold-500/75 text-gold-300 px-5 py-3.5 rounded-xl shadow-2xl">
             <svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
             </svg>
@@ -132,47 +132,169 @@
         </div>
     </div>
 
-    <!-- Верхняя навигация (Sticky) -->
-    <nav class="sticky top-0 z-40 backdrop-blur-md bg-pwbg-950/90 border-b border-gold-500/25">
+    <!-- Верхняя закреплённая навигация -->
+    <nav class="sticky top-0 z-40 backdrop-blur-md bg-pwbg-950/92 border-b border-gold-500/25">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-            <a href="#prep" class="flex items-center gap-2.5 group">
+            <a href="#shouts" class="flex items-center gap-2.5 group">
                 <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-gold-300 to-gold-600 flex items-center justify-center shadow-lg shadow-gold-500/20">
                     <svg class="w-5 h-5 text-pwbg-950" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z"/>
                     </svg>
                 </div>
-                <span class="font-fantasy font-bold text-gold-300 tracking-wide text-sm sm:text-base group-hover:text-gold-400 transition">ГБП • PW 1.4.6</span>
+                <span class="font-fantasy font-bold text-gold-300 tracking-wide text-sm sm:text-base group-hover:text-gold-400 transition">ГБП • Comeback PW</span>
             </a>
-            <div class="flex items-center gap-1 sm:gap-1.5 text-xs sm:text-sm overflow-x-auto pb-1 sm:pb-0">
-                <a href="#prep" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-gold-300 hover:bg-pwbg-800 transition whitespace-nowrap">1. Подготовка</a>
-                <a href="#teleports" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-gold-300 hover:bg-pwbg-800 transition whitespace-nowrap">2. Карта ТП</a>
-                <a href="#party" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-gold-300 hover:bg-pwbg-800 transition whitespace-nowrap">3. Конструктор</a>
-                <a href="#generals" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-gold-300 hover:bg-pwbg-800 transition whitespace-nowrap">4. Генералы</a>
-                <a href="#boss" class="px-2.5 py-1.5 rounded-lg text-red-400 hover:text-red-300 hover:bg-red-950/40 transition font-semibold whitespace-nowrap">5. Кровавый Ло</a>
+
+            <div class="flex items-center gap-1 sm:gap-1.5 text-xs sm:text-sm overflow-x-auto pb-1 sm:pb-0 max-w-full">
+                <a href="#shouts" class="px-2.5 py-1.5 rounded-lg text-gold-300 bg-gold-500/10 border border-gold-500/30 hover:bg-gold-500/20 transition font-semibold whitespace-nowrap">Кричалки и Состав</a>
+                <a href="#prep" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-gold-300 hover:bg-pwbg-800 transition whitespace-nowrap">Чек-лист ПЛа</a>
+                <a href="#teleports" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-gold-300 hover:bg-pwbg-800 transition whitespace-nowrap">Карта ТП</a>
+                <a href="#party" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-gold-300 hover:bg-pwbg-800 transition whitespace-nowrap">Конструктор пати</a>
+                <a href="#generals" class="px-2.5 py-1.5 rounded-lg text-slate-300 hover:text-gold-300 hover:bg-pwbg-800 transition whitespace-nowrap">5 Генералов</a>
+                <a href="#boss" class="px-2.5 py-1.5 rounded-lg text-red-400 hover:text-red-300 hover:bg-red-950/40 transition font-semibold whitespace-nowrap">Кровавый Ло</a>
             </div>
         </div>
     </nav>
 
     <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-16">
 
+        <!-- Заголовок страницы -->
+        <header class="text-center space-y-3.5 max-w-3xl mx-auto">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-500/10 border border-gold-500/35 text-gold-300 text-xs font-semibold tracking-wider uppercase">
+                <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+                Comeback PW • Версии 1.4.6 и 1.3.6
+            </div>
+            <h1 class="font-fantasy text-3xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-amber-100 to-gold-500 leading-tight">
+                ГБП: Полный гайд до Кровавого Ло
+            </h1>
+            <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+                Всё в одном месте для ПЛа и новичков: готовые кричалки в Мир и Горн, чек-лист запуска, интерактивная карта телепортов, конструктор пати и тактика на 5 генералов и Кровавого Ло.
+            </p>
+        </header>
+
         <!-- ======================================================= -->
-        <!-- 1. ПОДГОТОВКА И ВХОД (ЧТО НЕ ЗАБЫТЬ) -->
+        <!-- РАЗДЕЛ 1: КРИЧАЛКИ В МИР И ГОРН + ФИЛЬТР СОСТАВА -->
         <!-- ======================================================= -->
-        <section id="prep" class="space-y-7">
-            <div class="text-center space-y-3.5 max-w-3xl mx-auto">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-500/10 border border-gold-500/35 text-gold-300 text-xs font-semibold tracking-wider uppercase">
-                    <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
-                    Perfect World 1.4.6 / Comeback PW
+        <section id="shouts" class="scroll-mt-24 space-y-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-gold-300">1. Кричалки (Сбор) и Баланс ролей</h2>
+                    <p class="text-sm text-slate-400 mt-1">Выберите версию сервера, настройте баланс ролей и копируйте кричалки в один клик</p>
                 </div>
-                <h1 class="font-fantasy text-3xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-amber-100 to-gold-500 leading-tight">
-                    ГБП: Полный гайд до Кровавого Ло
-                </h1>
-                <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
-                    Интерактивная шпаргалка для ПЛа и новичков: куда бежать, почему нужен конкретный класс, готовые короткие строки для игрового чата PW и тактика на всех боссов.
-                </p>
+
+                <!-- Переключатель версий -->
+                <div class="inline-flex p-1 rounded-xl bg-pwbg-900 border border-gold-500/30 self-start md:self-auto">
+                    <button id="ver-btn-146" class="ver-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 shadow-md" data-ver="146">
+                        Версия 1.4.6 (с фильтром)
+                    </button>
+                    <button id="ver-btn-136" class="ver-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition text-slate-300 hover:text-gold-300" data-ver="136">
+                        Версия 1.3.6 (Классика)
+                    </button>
+                </div>
             </div>
 
-            <!-- Чек-лист подготовки -->
+            <!-- Плашка-подсказка по версии -->
+            <div id="version-tip" class="rounded-2xl p-4 sm:p-5 bg-gold-500/10 border border-gold-500/35 flex items-start gap-3.5">
+                <div class="p-2 rounded-xl bg-gold-500/20 text-gold-300 shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                </div>
+                <p id="version-tip-text" class="text-xs sm:text-sm text-amber-100/95 leading-relaxed"></p>
+            </div>
+
+            <!-- Блок для 1.4.6: Правила набора слабых + Таблица баланса ролей -->
+            <div id="extra-146-blocks" class="space-y-6">
+                <!-- Инфо-блок: Как собирать, если просятся слабые -->
+                <div class="fantasy-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-amber-400 space-y-3">
+                    <div class="flex items-center gap-2.5">
+                        <span class="p-1.5 rounded-lg bg-amber-500/20 text-amber-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                            </svg>
+                        </span>
+                        <h3 class="text-base sm:text-lg font-bold text-amber-300">Как собирать, если просятся слабые (Правила ПЛа)</h3>
+                    </div>
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-200">
+                        <li class="p-3 rounded-xl bg-pwbg-900/90 border border-slate-800">
+                            <strong class="text-gold-300">Мягкий фильтр через шифт пухи в ПМ:</strong> звучит вежливо, но даёт тебе полный контроль — ты сам решаешь, кого брать, а кому вежливо отказать.
+                        </li>
+                        <li class="p-3 rounded-xl bg-pwbg-900/90 border border-slate-800">
+                            <strong class="text-gold-300">Максимум 1–2 слабых на пати:</strong> одного ставь строго на <span class="text-red-400 font-semibold">Красную</span> (самая простая и длинная дорога), второго — в пару к сильному страхующему или на <span class="text-sky-400 font-semibold">Синюю</span> (если дальник).
+                        </li>
+                        <li class="p-3 rounded-xl bg-pwbg-900/90 border border-slate-800">
+                            <strong class="text-red-300">На Белую и Тёмную — только одетых ДД:</strong> если туда встанет слабый игрок, пачки мобов добегут до Шуй Чжи и заход провалится.
+                        </li>
+                        <li class="p-3 rounded-xl bg-pwbg-900/90 border border-slate-800">
+                            <strong class="text-emerald-300">Если 1–2 слабых уже в пати:</strong> переключайся на кричалки из блока <em>«Когда 1–2 слабых уже в пати (добор сильных)»</em>.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Таблица баланса ролей -->
+                <div class="fantasy-card rounded-2xl p-5 sm:p-6 space-y-4">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-gold-300">Баланс ролей (Сколько нужно дальников, масс-ДД и ближников)</h3>
+                        <p class="text-xs text-slate-400 mt-0.5">Идеальное распределение на пати из 6 человек</p>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                            <thead>
+                                <tr class="border-b border-slate-800 text-gold-300/90 uppercase text-[11px] tracking-wider">
+                                    <th class="py-2.5 pr-3">Роль</th>
+                                    <th class="py-2.5 px-3">Кол-во</th>
+                                    <th class="py-2.5 px-3">Классы</th>
+                                    <th class="py-2.5 px-3">Локации</th>
+                                    <th class="py-2.5 pl-3">Почему именно так</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-800/80 text-slate-200">
+                                <tr class="hover:bg-pwbg-900/60 transition">
+                                    <td class="py-3 pr-3 font-bold text-sky-300 whitespace-nowrap">Дальники</td>
+                                    <td class="py-3 px-3 font-bold whitespace-nowrap">2 чел.</td>
+                                    <td class="py-3 px-3">Маг, Лук, Шам, Дру, Мист</td>
+                                    <td class="py-3 px-3"><span class="text-amber-300 font-semibold">Жёлтая</span> и <span class="text-sky-300 font-semibold">Синяя</span></td>
+                                    <td class="py-3 pl-3 text-slate-300">Мобы-дальники, на Жёлтой отбегают и вешают шипы.</td>
+                                </tr>
+                                <tr class="hover:bg-pwbg-900/60 transition">
+                                    <td class="py-3 pr-3 font-bold text-slate-100 whitespace-nowrap">Масс-ДД / Ближники</td>
+                                    <td class="py-3 px-3 font-bold whitespace-nowrap">2 чел.</td>
+                                    <td class="py-3 px-3">Страж, Вар, Син</td>
+                                    <td class="py-3 px-3"><span class="text-slate-100 font-semibold">Белая</span> и <span class="text-purple-300 font-semibold">Тёмная</span></td>
+                                    <td class="py-3 pl-3 text-slate-300">На Белой короткая дорога и пачки по 3 (нужны массы); на Тёмной чистят бафы.</td>
+                                </tr>
+                                <tr class="hover:bg-pwbg-900/60 transition">
+                                    <td class="py-3 pr-3 font-bold text-red-300 whitespace-nowrap">Любой / Слабый слот</td>
+                                    <td class="py-3 px-3 font-bold whitespace-nowrap">1 чел.</td>
+                                    <td class="py-3 px-3">Танк, Прист или слабый ДД</td>
+                                    <td class="py-3 px-3"><span class="text-red-400 font-semibold">Красная</span></td>
+                                    <td class="py-3 pl-3 text-slate-300">Самая простая и длинная дорога, справится кто угодно.</td>
+                                </tr>
+                                <tr class="hover:bg-pwbg-900/60 transition">
+                                    <td class="py-3 pr-3 font-bold text-gold-300 whitespace-nowrap">Страхующий / Чистка</td>
+                                    <td class="py-3 px-3 font-bold whitespace-nowrap">1 чел.</td>
+                                    <td class="py-3 px-3">Друид, Прист или топ-ДД</td>
+                                    <td class="py-3 px-3"><span class="text-gold-300 font-semibold">Центр / Хелп</span></td>
+                                    <td class="py-3 pl-3 text-slate-300">Прыгает на помощь при просадке и чистит Ло на 20% ХП.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="p-3 rounded-xl bg-pwbg-950/80 border border-gold-500/25 text-xs text-amber-200/90">
+                        <strong>Примечание для 1.4.6:</strong> в р8р / Нирване / Морае жёсткая привязка к ближнику нужна только на <strong>Белой</strong>; на Тёмной и Красной спокойно отстоит любой одетый дальник.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Контейнер категорий кричалок -->
+            <div id="shouts-container" class="space-y-6">
+                <!-- Генерируется через JS -->
+            </div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- РАЗДЕЛ 2: ЧЕК-ЛИСТ ПОДГОТОВКИ ПЛА -->
+        <!-- ======================================================= -->
+        <section id="prep" class="scroll-mt-24 space-y-6">
             <div class="fantasy-card rounded-2xl p-5 sm:p-7 space-y-5">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
                     <div class="flex items-center gap-3">
@@ -182,8 +304,8 @@
                             </svg>
                         </div>
                         <div>
-                            <h2 class="text-lg sm:text-xl font-bold text-slate-100">1. Подготовка и вход (что не забыть)</h2>
-                            <p class="text-xs sm:text-sm text-slate-400">Проверьте все пункты перед запуском волн у НПС Годлатин</p>
+                            <h2 class="font-fantasy text-xl sm:text-2xl font-bold text-gold-300">2. Чек-лист подготовки ПЛа</h2>
+                            <p class="text-xs sm:text-sm text-slate-400">Отметки сохраняются автоматически в браузере (localStorage)</p>
                         </div>
                     </div>
                     <div class="flex items-center gap-3">
@@ -191,49 +313,48 @@
                         <div class="w-28 h-2.5 bg-pwbg-950 rounded-full overflow-hidden border border-slate-800">
                             <div id="prep-progress-bar" class="h-full bg-gradient-to-r from-gold-600 to-gold-300 w-0 transition-all duration-300"></div>
                         </div>
+                        <button id="reset-prep-btn" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-pwbg-800 hover:bg-pwbg-700 text-slate-300 border border-slate-700 transition">Сброс</button>
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
                     <label class="flex items-start gap-3.5 p-4 rounded-xl bg-pwbg-900/90 border border-slate-800 hover:border-gold-500/40 cursor-pointer transition">
-                        <input type="checkbox" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
-                        <div>
-                            <div class="font-semibold text-slate-100">Взять все квесты и титулы ДО запуска</div>
-                            <p class="text-xs text-slate-400 mt-1">Проверьте еженедельку, квесты на титулы ГБП и свободные слоты в списке заданий.</p>
-                        </div>
-                    </label>
-
-                    <label class="flex items-start gap-3.5 p-4 rounded-xl bg-pwbg-900/90 border border-slate-800 hover:border-gold-500/40 cursor-pointer transition">
-                        <input type="checkbox" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
+                        <input type="checkbox" data-prep-id="mirages" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
                         <div>
                             <div class="font-semibold text-slate-100">12 миражей в инвентаре у ПЛа</div>
-                            <p class="text-xs text-slate-400 mt-1">Без 12 Камней бессмертных нельзя запустить режим защиты всех 5 стихий.</p>
+                            <p class="text-xs text-slate-400 mt-1">Без 12 Камней бессмертных нельзя запустить защиту всех пяти элементов.</p>
                         </div>
                     </label>
 
                     <label class="flex items-start gap-3.5 p-4 rounded-xl bg-pwbg-900/90 border border-slate-800 hover:border-gold-500/40 cursor-pointer transition">
-                        <input type="checkbox" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
+                        <input type="checkbox" data-prep-id="npc" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
                         <div>
-                            <div class="font-semibold text-slate-100">Расходники и место в рюкзаке</div>
-                            <p class="text-xs text-slate-400 mt-1">Хирки, пельмени, соски на физ/маг, иммунки (6/12 сек), джинн с уверенкой и свободные ячейки.</p>
+                            <div class="font-semibold text-slate-100">Поговорить с НПС Годлатин (Золотая Решётка)</div>
+                            <p class="text-xs text-slate-400 mt-1">На входе выбрать: <span class="text-gold-300 font-semibold">«Перемены в городе»</span> → <span class="text-gold-300 font-semibold">«Я верю, что мы защитим все пять элементов»</span>.</p>
                         </div>
                     </label>
 
                     <label class="flex items-start gap-3.5 p-4 rounded-xl bg-pwbg-900/90 border border-slate-800 hover:border-gold-500/40 cursor-pointer transition">
-                        <input type="checkbox" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
+                        <input type="checkbox" data-prep-id="roles" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
                         <div>
-                            <div class="font-semibold text-slate-100">Запуск у НПС Годлатин (на входе)</div>
-                            <p class="text-xs text-slate-400 mt-1">Диалог: <span class="text-gold-300 font-semibold">«Перемены в городе»</span> → <span class="text-gold-300 font-semibold">«Я верю, что мы защитим все пять элементов»</span>.</p>
+                            <div class="font-semibold text-slate-100">Распределить 5 локаций и страхующего ДО старта волн</div>
+                            <p class="text-xs text-slate-400 mt-1">Сильных ДД — на Белую и Тёмную, слабого — на Красную. Запускать только после «+» от всех 5 защитников.</p>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start gap-3.5 p-4 rounded-xl bg-pwbg-900/90 border border-slate-800 hover:border-gold-500/40 cursor-pointer transition">
+                        <input type="checkbox" data-prep-id="purge" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
+                        <div>
+                            <div class="font-semibold text-slate-100">Проверить наличие чистки на Кровавого Ло</div>
+                            <p class="text-xs text-slate-400 mt-1">Убедитесь, что в пати есть Друид (Изгнание) или пуха с абилкой снятия бафов на 20% ХП босса.</p>
                         </div>
                     </label>
 
                     <label class="md:col-span-2 flex items-start gap-3.5 p-4 rounded-xl bg-amber-950/35 border border-amber-500/50 hover:border-amber-400 cursor-pointer transition">
-                        <input type="checkbox" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
+                        <input type="checkbox" data-prep-id="noaoe" class="prep-check mt-1 w-5 h-5 rounded accent-amber-500 cursor-pointer shrink-0">
                         <div>
-                            <div class="font-bold text-amber-300">ВАЖНОЕ ПРАВИЛО СТАРТА: ПЛ ждёт «+» от всех 5 защитников!</div>
-                            <p class="text-xs sm:text-sm text-amber-100/90 mt-1">
-                                ПЛ <strong>НЕ нажимает запуск</strong>, пока все 5 защитников не телепортируются на свои локации, не добегут <strong>в начало дороги</strong> (подальше от Шуй Чжи) и не поставят «+» в чат.
-                            </p>
+                            <div class="font-bold text-amber-300">Предупредить пати не бить массами рядом с НПС Шуй Чжи</div>
+                            <p class="text-xs text-amber-100/90 mt-1">АОЕ-скиллы бьют по защищаемому НПС. Все должны стоять в начале дороги и отводить Духа гидры.</p>
                         </div>
                     </label>
                 </div>
@@ -241,41 +362,39 @@
         </section>
 
         <!-- ======================================================= -->
-        <!-- 2. ИНТЕРАКТИВНАЯ КАРТА ТЕЛЕПОРТОВ (ЭТАП 1: ЗАЩИТА) -->
+        <!-- РАЗДЕЛ 3: ИНТЕРАКТИВНАЯ КАРТА ТЕЛЕПОРТОВ И РОЛЕЙ (ЭТАП 1) -->
         <!-- ======================================================= -->
-        <section id="teleports" class="space-y-6">
+        <section id="teleports" class="scroll-mt-24 space-y-6">
             <div>
-                <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-gold-300">2. Интерактивная карта телепортов (Этап 1: Защита)</h2>
-                <p class="text-sm text-slate-400 mt-1">Нажмите на любой цветной кружок, подпись или «Центр» — справа откроется подробная инструкция, куда бежать и почему нужен именно этот класс</p>
+                <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-gold-300">3. Интерактивная карта телепортов и ролей (Этап 1)</h2>
+                <p class="text-sm text-slate-400 mt-1">Нажмите на любой цветной узел, «Центр» или кнопку ниже — справа откроется подробный разбор и готовая строка для чата PW</p>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-                <!-- Левая колонка: SVG-карта -->
+                <!-- SVG-карта -->
                 <div class="lg:col-span-6 fantasy-card rounded-2xl p-4 sm:p-6 flex flex-col justify-between">
                     <div class="relative w-full aspect-square max-w-[440px] mx-auto flex items-center justify-center">
                         <svg viewBox="0 0 420 420" class="w-full h-full select-none">
-                            <!-- Декоративные орбиты -->
                             <circle cx="210" cy="210" r="148" fill="none" stroke="rgba(212,175,55,0.14)" stroke-width="1" stroke-dasharray="4 6"/>
                             <circle cx="210" cy="210" r="88" fill="none" stroke="rgba(212,175,55,0.08)" stroke-width="1"/>
 
-                            <!-- Анимированные линии телепорта -->
                             <line id="line-white" x1="210" y1="210" x2="210" y2="62" stroke="#e2e8f0" stroke-width="2.5" opacity="0.45" class="teleport-line"/>
                             <line id="line-dark" x1="210" y1="210" x2="350" y2="164" stroke="#a855f7" stroke-width="2.5" opacity="0.45" class="teleport-line"/>
                             <line id="line-yellow" x1="210" y1="210" x2="298" y2="332" stroke="#f59e0b" stroke-width="2.5" opacity="0.45" class="teleport-line"/>
                             <line id="line-blue" x1="210" y1="210" x2="122" y2="332" stroke="#38bdf8" stroke-width="2.5" opacity="0.45" class="teleport-line"/>
                             <line id="line-red" x1="210" y1="210" x2="70" y2="164" stroke="#ef4444" stroke-width="2.5" opacity="0.45" class="teleport-line"/>
 
-                            <!-- Узел: ЦЕНТР (Кликабельный!) -->
+                            <!-- Центр -->
                             <g class="map-node cursor-pointer" data-loc="center" transform="translate(210, 210)">
                                 <circle class="active-ring hidden node-active-ring" r="54" fill="none" stroke="#d4af37" stroke-width="2.5"/>
                                 <circle r="46" fill="#131824" stroke="#d4af37" stroke-width="3"/>
                                 <circle r="40" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
-                                <text y="-8" text-anchor="middle" fill="#f3d98b" font-size="12" font-weight="800">ЦЕНТР</text>
-                                <text y="6" text-anchor="middle" fill="#cbd5e1" font-size="9.5" font-weight="600">НПС-Телепорт</text>
+                                <text y="-8" text-anchor="middle" fill="#f5dc93" font-size="12" font-weight="800">ЦЕНТР</text>
+                                <text y="6" text-anchor="middle" fill="#cbd5e1" font-size="9.5" font-weight="600">Старт / ТП</text>
                                 <text y="18" text-anchor="middle" fill="#94a3b8" font-size="8.5">+ 6-й страхующий</text>
                             </g>
 
-                            <!-- Узел 1: БЕЛАЯ -->
+                            <!-- Белая -->
                             <g class="map-node cursor-pointer" data-loc="white" transform="translate(210, 62)">
                                 <circle class="active-ring hidden node-active-ring" r="44" fill="none" stroke="#e2e8f0" stroke-width="2.5"/>
                                 <circle r="36" fill="#1e293b" stroke="#e2e8f0" stroke-width="3"/>
@@ -283,7 +402,7 @@
                                 <text y="11" text-anchor="middle" fill="#cbd5e1" font-size="9">Алая тень</text>
                             </g>
 
-                            <!-- Узел 2: ТЁМНАЯ -->
+                            <!-- Тёмная -->
                             <g class="map-node cursor-pointer" data-loc="dark" transform="translate(350, 164)">
                                 <circle class="active-ring hidden node-active-ring" r="44" fill="none" stroke="#a855f7" stroke-width="2.5"/>
                                 <circle r="36" fill="#2e1065" stroke="#a855f7" stroke-width="3"/>
@@ -291,7 +410,7 @@
                                 <text y="11" text-anchor="middle" fill="#d8b4fe" font-size="9">Ловец душ</text>
                             </g>
 
-                            <!-- Узел 3: ЖЁЛТАЯ -->
+                            <!-- Жёлтая -->
                             <g class="map-node cursor-pointer" data-loc="yellow" transform="translate(298, 332)">
                                 <circle class="active-ring hidden node-active-ring" r="44" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
                                 <circle r="36" fill="#451a03" stroke="#f59e0b" stroke-width="3"/>
@@ -299,7 +418,7 @@
                                 <text y="11" text-anchor="middle" fill="#fcd34d" font-size="8.5">Тоск. дракон</text>
                             </g>
 
-                            <!-- Узел 4: СИНЯЯ -->
+                            <!-- Синяя -->
                             <g class="map-node cursor-pointer" data-loc="blue" transform="translate(122, 332)">
                                 <circle class="active-ring hidden node-active-ring" r="44" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
                                 <circle r="36" fill="#082f49" stroke="#38bdf8" stroke-width="3"/>
@@ -307,7 +426,7 @@
                                 <text y="11" text-anchor="middle" fill="#7dd3fc" font-size="8.5">Краснозубый</text>
                             </g>
 
-                            <!-- Узел 5: КРАСНАЯ -->
+                            <!-- Красная -->
                             <g class="map-node cursor-pointer" data-loc="red" transform="translate(70, 164)">
                                 <circle class="active-ring hidden node-active-ring" r="44" fill="none" stroke="#ef4444" stroke-width="2.5"/>
                                 <circle r="36" fill="#450a0a" stroke="#ef4444" stroke-width="3"/>
@@ -317,9 +436,9 @@
                         </svg>
                     </div>
 
-                    <!-- Кнопки быстрого выбора (кликабельные подписи) -->
+                    <!-- Кнопки-подписи под картой -->
                     <div class="flex flex-wrap justify-center gap-2 mt-3">
-                        <button data-loc="center" class="loc-pill px-3 py-1.5 rounded-lg text-xs font-semibold border border-gold-500/50 bg-gold-500/15 text-gold-300 hover:bg-gold-500/25 transition">Центр (ТП)</button>
+                        <button data-loc="center" class="loc-pill px-3 py-1.5 rounded-lg text-xs font-semibold border border-gold-500/50 bg-gold-500/15 text-gold-300 hover:bg-gold-500/25 transition">Центр (Старт/ТП)</button>
                         <button data-loc="white" class="loc-pill px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-400/40 bg-slate-800/80 text-slate-100 hover:bg-slate-700 transition">Белая</button>
                         <button data-loc="dark" class="loc-pill px-3 py-1.5 rounded-lg text-xs font-semibold border border-purple-500/40 bg-purple-950/60 text-purple-200 hover:bg-purple-900/60 transition">Тёмная</button>
                         <button data-loc="yellow" class="loc-pill px-3 py-1.5 rounded-lg text-xs font-semibold border border-amber-500/40 bg-amber-950/60 text-amber-200 hover:bg-amber-900/60 transition">Жёлтая</button>
@@ -328,7 +447,7 @@
                     </div>
                 </div>
 
-                <!-- Правая колонка: Подробная карточка выбранной локации -->
+                <!-- Детальная карточка локации -->
                 <div class="lg:col-span-6 fantasy-card rounded-2xl p-6 flex flex-col justify-between gap-5">
                     <div class="space-y-4">
                         <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3.5">
@@ -342,38 +461,30 @@
                             <span id="loc-difficulty" class="px-3 py-1 rounded-full text-xs font-semibold border">Высокая динамика</span>
                         </div>
 
-                        <!-- Куда идти и где встать -->
                         <div class="p-3.5 rounded-xl bg-pwbg-900/90 border border-slate-800">
-                            <div class="text-xs font-bold uppercase tracking-wider text-gold-400 mb-1.5 flex items-center gap-1.5">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                                Куда идти и где встать
-                            </div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-gold-400 mb-1.5">Особенности дороги и мобов</div>
                             <p id="loc-where" class="text-sm text-slate-200 leading-relaxed"></p>
                         </div>
 
-                        <!-- Кто сюда нужен -->
                         <div>
                             <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Кто сюда нужен</div>
                             <div id="loc-classes" class="flex flex-wrap gap-2"></div>
                         </div>
 
-                        <!-- ПОЧЕМУ именно этот класс здесь нужен -->
                         <div class="p-4 rounded-xl bg-pwbg-900/75 border border-gold-500/25">
-                            <div class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">Почему именно этот класс здесь нужен?</div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">Почему именно этот класс?</div>
                             <p id="loc-why" class="text-sm text-slate-200 leading-relaxed"></p>
                         </div>
                     </div>
 
-                    <!-- Кнопка копирования короткой инструкции для чата PW -->
                     <div class="pt-3 border-t border-slate-800 space-y-2">
                         <div class="flex items-center justify-between text-xs text-slate-400">
-                            <span>Готовая строка для чата PW (до 80 симв.):</span>
+                            <span>Короткая строка для чата PW (&lt;80 симв.):</span>
                             <span id="loc-chat-len" class="font-mono text-emerald-400 font-semibold">0/80</span>
                         </div>
                         <div id="loc-chat-preview" class="text-xs font-mono bg-pwbg-950 border border-slate-800 rounded-lg px-3 py-2 text-slate-300 break-words"></div>
-                        <button id="copy-loc-btn" class="w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-lg shadow-gold-500/15 flex items-center justify-center gap-2">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
-                            Скопировать инструкцию по этой локе для чата PW
+                        <button id="copy-loc-btn" class="w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-lg shadow-gold-500/15">
+                            Копировать инструкцию для чата PW
                         </button>
                     </div>
                 </div>
@@ -382,26 +493,26 @@
             <!-- 3 золотых правила защиты -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div class="fantasy-card rounded-2xl p-5 border-t-4 border-t-red-500">
-                    <h3 class="text-base font-bold text-slate-100 mb-1.5">1. Никаких массов у Шуй Чжи</h3>
+                    <h3 class="text-base font-bold text-slate-100 mb-1.5">1. Не бить массами рядом с Шуй Чжи</h3>
                     <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                        Ваши АОЕ-скиллы бьют по защищаемому НПС. Если подпустить мобов вплотную и ударить массом — вы убьёте Шуй Чжи сами и провалите заход.
+                        АОЕ-скиллы наносят урон защищаемому НПС. Если подпустить мобов вплотную и ударить массом — можно убить Шуй Чжи самому и провалить заход.
                     </p>
                 </div>
                 <div class="fantasy-card rounded-2xl p-5 border-t-4 border-t-emerald-500">
-                    <h3 class="text-base font-bold text-slate-100 mb-1.5">2. Отводите Духа гидры</h3>
+                    <h3 class="text-base font-bold text-slate-100 mb-1.5">2. Перехватывать и отводить Духа гидры</h3>
                     <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                        Медленный моб, кидающий ядовитые лужи (урон деревом). Перехватывайте его далеко от НПС и быстро заливайте.
+                        Медленный моб, кидающий ядовитые лужи деревом. Перехватывайте его далеко от НПС и быстро заливайте.
                     </p>
                 </div>
                 <div class="fantasy-card rounded-2xl p-5 border-t-4 border-t-gold-400">
-                    <h3 class="text-base font-bold text-slate-100 mb-1.5">3. Цель — 180 очков стихий</h3>
+                    <h3 class="text-base font-bold text-slate-100 mb-1.5">3. Добить 180/180 очков стихий</h3>
                     <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                        Нужно набрать по <strong class="text-gold-300">180/180</strong> на каждой из 5 локаций. Прогресс видно прямо в списке заданий справа.
+                        Нужно набрать по <strong class="text-gold-300">180/180</strong> на каждой из 5 локаций — прогресс отображается в списке заданий.
                     </p>
                 </div>
             </div>
 
-            <!-- Яркая панель SOS -->
+            <!-- SOS-панель -->
             <div class="rounded-2xl bg-gradient-to-r from-red-950/70 via-pwbg-900 to-amber-950/50 border-2 border-red-500/60 p-5 sm:p-6 shadow-xl">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
                     <div class="flex items-start gap-3.5">
@@ -411,74 +522,72 @@
                             </svg>
                         </div>
                         <div class="space-y-1.5">
-                            <h3 class="text-base sm:text-lg font-extrabold text-red-300 uppercase tracking-wide">SOS: Что делать, если умер или проседаешь?</h3>
-                            <ul class="text-xs sm:text-sm text-slate-200 space-y-1">
-                                <li>• <strong>Если умер:</strong> НЕ жди реса! Сразу вставай в город (появишься на входе данжа) → жми НПС-телепортер → мгновенно прыгай обратно на свой цвет.</li>
-                                <li>• <strong>Если заваливают мобы:</strong> пиши в чат <strong class="text-amber-300">«ХЕЛП [Цвет]»</strong> — 6-й страхующий игрок сразу прыгнет к тебе через ТП.</li>
-                            </ul>
+                            <h3 class="text-base sm:text-lg font-extrabold text-red-300 uppercase tracking-wide">SOS: Что делать при смерти или просадке?</h3>
+                            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                                <strong>Если умер:</strong> не жди реса — вставай в начале данжа → через НПС-телепортера сразу прыгай обратно на свой цвет. Если заваливают мобы — жми кнопку ниже и кидай в чат 6-му страхующему:
+                            </p>
                         </div>
                     </div>
-                    <div class="flex flex-wrap gap-1.5 shrink-0">
-                        <button onclick="copyText('ХЕЛП БЕЛАЯ! Срочно помощь на Белую!')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-500 transition">ХЕЛП Белая</button>
-                        <button onclick="copyText('ХЕЛП ТЕМНАЯ! Срочно помощь на Темную!')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-purple-950 hover:bg-purple-900 text-purple-200 border border-purple-500/60 transition">ХЕЛП Тёмная</button>
-                        <button onclick="copyText('ХЕЛП ЖЕЛТАЯ! Срочно помощь на Желтую!')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-amber-950 hover:bg-amber-900 text-amber-200 border border-amber-500/60 transition">ХЕЛП Жёлтая</button>
-                        <button onclick="copyText('ХЕЛП СИНЯЯ! Срочно помощь на Синюю!')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-sky-950 hover:bg-sky-900 text-sky-200 border border-sky-500/60 transition">ХЕЛП Синяя</button>
-                        <button onclick="copyText('ХЕЛП КРАСНАЯ! Срочно помощь на Красную!')" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-red-950 hover:bg-red-900 text-red-200 border border-red-500/60 transition">ХЕЛП Красная</button>
+                    <div class="flex flex-wrap gap-2 shrink-0">
+                        <button onclick="copyWithFeedback(this, 'ХЕЛП БЕЛАЯ!')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-500 transition">ХЕЛП БЕЛАЯ!</button>
+                        <button onclick="copyWithFeedback(this, 'ХЕЛП ТЁМНАЯ!')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-purple-950 hover:bg-purple-900 text-purple-200 border border-purple-500/60 transition">ХЕЛП ТЁМНАЯ!</button>
+                        <button onclick="copyWithFeedback(this, 'ХЕЛП ЖЁЛТАЯ!')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-950 hover:bg-amber-900 text-amber-200 border border-amber-500/60 transition">ХЕЛП ЖЁЛТАЯ!</button>
+                        <button onclick="copyWithFeedback(this, 'ХЕЛП СИНЯЯ!')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-sky-950 hover:bg-sky-900 text-sky-200 border border-sky-500/60 transition">ХЕЛП СИНЯЯ!</button>
+                        <button onclick="copyWithFeedback(this, 'ХЕЛП КРАСНАЯ!')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-red-950 hover:bg-red-900 text-red-200 border border-red-500/60 transition">ХЕЛП КРАСНАЯ!</button>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- ======================================================= -->
-        <!-- 3. КОНСТРУКТОР ПАТИ ДЛЯ ПЛА (3 РЕЖИМА КОПИРОВАНИЯ) -->
+        <!-- РАЗДЕЛ 4: КОНСТРУКТОР ПАТИ ДЛЯ ПЛА -->
         <!-- ======================================================= -->
-        <section id="party" class="space-y-6">
+        <section id="party" class="scroll-mt-24 space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div>
-                    <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-gold-300">3. Конструктор пати для ПЛа</h2>
-                    <p class="text-sm text-slate-400 mt-1">Введите ники и классы — скрипт проверит расстановку и соберёт готовый текст для чата PW, Discord или TeamSpeak</p>
+                    <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-gold-300">4. Конструктор пати для ПЛа</h2>
+                    <p class="text-sm text-slate-400 mt-1">Введите ники и классы — скрипт расставит игроков по оптимальным цветам и соберёт вывод под чат PW, Discord или TeamSpeak</p>
                 </div>
-                <button id="auto-assign-btn" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-pwbg-800 border border-gold-500/60 text-gold-300 hover:bg-gold-500/15 transition flex items-center gap-2 shrink-0">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
-                    Авто-расставить по классам
-                </button>
+                <div class="flex flex-wrap gap-2 shrink-0">
+                    <button id="auto-assign-btn" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-pwbg-800 border border-gold-500/60 text-gold-300 hover:bg-gold-500/15 transition">
+                        Авто-расставить по классам
+                    </button>
+                    <button id="reset-party-btn" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-pwbg-900 border border-slate-700 text-slate-300 hover:bg-pwbg-800 transition">
+                        Сбросить
+                    </button>
+                </div>
             </div>
 
-            <!-- Сетка 6 слотов -->
             <div class="fantasy-card rounded-2xl p-5 sm:p-6 space-y-6">
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="party-slots-container">
-                    <!-- Генерируется через JS -->
+                    <!-- 6 слотов генерируются через JS -->
                 </div>
 
-                <!-- Вкладки форматов копирования -->
+                <!-- 3 вкладки вывода -->
                 <div class="border-t border-slate-800 pt-6 space-y-4">
                     <div class="flex flex-wrap gap-2">
-                        <button class="output-tab active-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition border" data-tab="pw">
-                            Игровой чат PW (короткие строки)
+                        <button class="output-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition border" data-tab="pw">
+                            Игровой чат PW (4 короткие строки)
                         </button>
                         <button class="output-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition border" data-tab="discord">
                             Discord
                         </button>
                         <button class="output-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition border" data-tab="ts">
-                            TeamSpeak / Голос (шпаргалка ПЛу)
+                            TeamSpeak / Голос
                         </button>
                     </div>
 
                     <!-- Вкладка 1: Игровой чат PW -->
-                    <div id="tab-pw" class="output-panel space-y-3">
-                        <p class="text-xs text-slate-400">
-                            В чате PW жёсткий лимит (~80 символов, без переносов строк). Копируйте и отправляйте по очереди:
-                        </p>
-                        <div id="pw-chat-lines" class="space-y-2.5">
-                            <!-- 4 короткие строки с живыми счётчиками генерируются через JS -->
-                        </div>
+                    <div id="tab-pw" class="output-panel space-y-2.5">
+                        <p class="text-xs text-slate-400">Лимит чата PW — до 80 символов. Счётчик подсветится красным, если строка превысит лимит:</p>
+                        <div id="pw-chat-lines" class="space-y-2.5"></div>
                     </div>
 
                     <!-- Вкладка 2: Discord -->
                     <div id="tab-discord" class="output-panel hidden space-y-3">
                         <pre id="discord-output" class="bg-pwbg-950 border border-slate-800 rounded-xl p-4 text-xs sm:text-sm text-slate-200 font-mono whitespace-pre-wrap overflow-x-auto"></pre>
-                        <button onclick="copyElementText('discord-output')" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition">
-                            Скопировать всё для Discord
+                        <button onclick="copyWithFeedback(this, document.getElementById('discord-output').textContent)" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition">
+                            Копировать для Discord
                         </button>
                     </div>
 
@@ -486,19 +595,19 @@
                     <div id="tab-ts" class="output-panel hidden space-y-4">
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                             <div class="p-4 rounded-xl bg-pwbg-900/90 border border-gold-500/30 space-y-2">
-                                <div class="text-xs font-bold uppercase tracking-wider text-gold-300">Что проговорить голосом перед стартом:</div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-gold-300">Шпаргалка ПЛу в микрофон:</div>
                                 <ol class="text-xs sm:text-sm text-slate-300 space-y-1.5 list-decimal list-inside">
-                                    <li>Назовите каждому его цвет и попросите прыгнуть через ТП в начало дороги.</li>
-                                    <li>Напомните: <strong>массы у Шуй Чжи не бьём</strong>, гидру отводим, при смерти сразу встаём и прыгаем назад.</li>
-                                    <li>Спросите в голос/чат: «Все на местах? Плюсы!» — и только после 5 плюсов запускайте у Годлатина.</li>
-                                    <li>На 180/180 скажите: «Все в центр! Идём вместе, <strong>мобов по дорогам НЕ пропускаем</strong>».</li>
+                                    <li>Назовите каждому его цвет — пусть прыгают через ТП в начало дороги.</li>
+                                    <li>Напомните: <strong>у Шуй Чжи массы не бьём</strong>, гидру отводим, при смерти сразу встаём и прыгаем назад.</li>
+                                    <li>Дождитесь 5 «+» на позициях и только потом запускайте у Годлатина.</li>
+                                    <li>На 180/180 скомандуйте: «Все в центр! Чистим дороги вместе, <strong>мобов не пропускаем</strong>».</li>
                                 </ol>
                             </div>
                             <div class="space-y-2.5">
                                 <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Текстовая сводка для чата TeamSpeak:</div>
                                 <pre id="ts-output" class="bg-pwbg-950 border border-slate-800 rounded-xl p-3.5 text-xs text-slate-200 font-mono whitespace-pre-wrap overflow-x-auto"></pre>
-                                <button onclick="copyElementText('ts-output')" class="px-5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition">
-                                    Скопировать сводку для ТС
+                                <button onclick="copyWithFeedback(this, document.getElementById('ts-output').textContent)" class="px-5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition">
+                                    Копировать сводку для ТС
                                 </button>
                             </div>
                         </div>
@@ -508,50 +617,39 @@
         </section>
 
         <!-- ======================================================= -->
-        <!-- 4. ЭТАП 2: ЗАЧИСТКА ДОРОГ И 5 ГЕНЕРАЛОВ -->
+        <!-- РАЗДЕЛ 5: ЭТАП 2 — ЗАЧИСТКА ДОРОГ И 5 ГЕНЕРАЛОВ -->
         <!-- ======================================================= -->
-        <section id="generals" class="space-y-6">
+        <section id="generals" class="scroll-mt-24 space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div>
-                    <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-gold-300">4. Этап 2: Зачистка дорог и 5 Генералов</h2>
-                    <p class="text-sm text-slate-400 mt-1">После набора 180/180 на всех 5 локациях пати собирается вместе и по очереди зачищает дороги к боссам</p>
+                    <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-gold-300">5. Этап 2 — Зачистка дорог и 5 Генералов</h2>
+                    <p class="text-sm text-slate-400 mt-1">После 180/180 на всех 5 локациях пати собирается вместе и по очереди зачищает дороги к боссам</p>
                 </div>
-                <button onclick="copyText('Все в центр! Идем вместе по дорогам, бьем ВСЕХ мобов, не пробегать!')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-lg shadow-gold-500/15 shrink-0">
-                    Скопировать команду в чат PW для Этапа 2
+                <button onclick="copyWithFeedback(this, 'Сбор в центре, чистим ВСЕХ мобов по пути к генералу!')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-lg shadow-gold-500/15 shrink-0">
+                    Копировать команду ПЛа в чат PW
                 </button>
             </div>
 
-            <!-- Пошаговый переход + Красное предупреждение -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
-                <div class="lg:col-span-5 fantasy-card rounded-2xl p-5 space-y-3">
-                    <h3 class="font-bold text-gold-300 text-sm uppercase tracking-wider">Как перейти на Этап 2:</h3>
-                    <ol class="text-xs sm:text-sm text-slate-200 space-y-2.5 list-decimal list-inside">
-                        <li>Убедитесь, что в квестах на всех 5 стихиях стоит <strong>180/180</strong>.</li>
-                        <li>Все 6 игроков телепортируются обратно в <strong>Центр</strong> (или сразу собираются всей пати на 1-й выбранной дороге, обычно Красной).</li>
-                        <li>Идём строго <strong>всей пати вместе</strong>: танк собирает, вар/ДД заливают, прист хилит.</li>
-                    </ol>
+            <!-- Красное предупреждение -->
+            <div class="rounded-2xl bg-red-950/55 border-2 border-red-500/80 p-5 flex items-start gap-4 shadow-lg shadow-red-950/40">
+                <div class="p-3 rounded-xl bg-red-500/20 text-red-400 shrink-0">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                    </svg>
                 </div>
-
-                <div class="lg:col-span-7 rounded-2xl bg-red-950/55 border-2 border-red-500/80 p-5 flex items-start gap-4 shadow-lg shadow-red-950/40">
-                    <div class="p-3 rounded-xl bg-red-500/20 text-red-400 shrink-0">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
-                        </svg>
-                    </div>
-                    <div>
-                        <h3 class="text-base sm:text-lg font-extrabold text-red-300 uppercase tracking-wide">НЕ ПРОБЕГАТЬ МОБОВ!</h3>
-                        <p class="text-xs sm:text-sm text-red-100/90 mt-1 leading-relaxed">
-                            На пути к каждому из 5 генералов нужно убить <strong>абсолютно каждого моба</strong> (проверяйте отагрившихся дальников за спиной!). Если пропустить хотя бы одного моба — босс мгновенно шотнет всю пати.
-                        </p>
-                    </div>
+                <div>
+                    <h3 class="text-base sm:text-lg font-extrabold text-red-300 uppercase tracking-wide">НЕЛЬЗЯ пробегать и оставлять живых мобов!</h3>
+                    <p class="text-xs sm:text-sm text-red-100/90 mt-1 leading-relaxed">
+                        По пути к каждому из 5 генералов нужно убить <strong>абсолютно всех мобов</strong>. Если пропустить хотя бы одного — босс мгновенно шотнет всю пати!
+                    </p>
                 </div>
             </div>
 
-            <!-- Трекер 5 Генералов -->
+            <!-- Интерактивный трекер 0/5 -->
             <div class="fantasy-card rounded-2xl p-5 sm:p-6 space-y-5">
                 <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
                     <div class="flex items-center gap-3">
-                        <span class="font-bold text-slate-100 text-base sm:text-lg">Прогресс по Генералам:</span>
+                        <span class="font-bold text-slate-100 text-base sm:text-lg">Трекер генералов (кликайте по карточкам):</span>
                         <span id="gen-progress-text" class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/15 text-gold-300 border border-gold-500/30">0 / 5 убито</span>
                     </div>
                     <div class="flex items-center gap-3">
@@ -563,27 +661,26 @@
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4" id="generals-grid">
-                    <!-- Карточки 5 генералов генерируются через JS -->
+                    <!-- 5 кликабельных карточек генерируются через JS -->
                 </div>
             </div>
         </section>
 
         <!-- ======================================================= -->
-        <!-- 5. ЭТАП 3: ФИНАЛЬНЫЙ БОСС — КРОВАВЫЙ ЛО -->
+        <!-- РАЗДЕЛ 6: ФИНАЛ — КРОВАВЫЙ ЛО -->
         <!-- ======================================================= -->
-        <section id="boss" class="space-y-6 pb-8">
+        <section id="boss" class="scroll-mt-24 space-y-6 pb-8">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div>
-                    <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-red-400">5. Финальный босс — Кровавый Ло</h2>
-                    <p class="text-sm text-slate-400 mt-1">Появляется после убийства всех 5 генералов. Потяните ползунок ХП, чтобы проверить фазу Ярости на 20%</p>
+                    <h2 class="font-fantasy text-2xl sm:text-3xl font-bold text-red-400">6. Финал — Кровавый Ло</h2>
+                    <p class="text-sm text-slate-400 mt-1">Появляется после убийства всех 5 генералов. Потяните ползунок ХП, чтобы проверить тайминг чистки</p>
                 </div>
-                <button onclick="copyText('Босс Ло: на 20% ХП баф ярости! Дру — чистка (Изгнание), остальные в иммун/бьем!')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-red-600 hover:bg-red-500 text-white transition shadow-lg shadow-red-900/30 shrink-0">
-                    Скопировать макрос-предупреждение в чат PW
+                <button onclick="copyWithFeedback(this, 'На 20% ХП у Ло баф ярости! Дру — сразу Изгнание (чистка), остальные осторожно!')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-red-600 hover:bg-red-500 text-white transition shadow-lg shadow-red-900/30 shrink-0">
+                    Копировать макрос в чат PW
                 </button>
             </div>
 
             <div id="boss-panel" class="fantasy-card rounded-2xl p-6 sm:p-8 border border-red-900/50 transition-all duration-300 space-y-6">
-                <!-- Заголовок и кнопки фаз -->
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
                     <div class="flex items-center gap-4">
                         <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-red-700 to-red-950 border border-red-500/60 flex items-center justify-center shadow-lg shadow-red-900/40 shrink-0">
@@ -597,19 +694,19 @@
                                 <h3 class="font-fantasy text-2xl font-bold text-slate-100">Кровавый Ло</h3>
                                 <span id="boss-status-badge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">Обычная фаза</span>
                             </div>
-                            <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Агр танка • Сфера приста • Чистка на 20% ХП</p>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Стандартный раздамаг • На 20% ХП баф на Ярость</p>
                         </div>
                     </div>
 
                     <div class="flex flex-wrap gap-2">
-                        <button onclick="setBossHp(100)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-pwbg-800 hover:bg-pwbg-700 text-slate-200 border border-slate-700 transition">100% Старт</button>
-                        <button onclick="setBossHp(25)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-950/70 hover:bg-amber-900/70 text-amber-200 border border-amber-500/40 transition">25% Копим чи</button>
+                        <button onclick="setBossHp(100)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-pwbg-800 hover:bg-pwbg-700 text-slate-200 border border-slate-700 transition">100%</button>
+                        <button onclick="setBossHp(25)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-950/70 hover:bg-amber-900/70 text-amber-200 border border-amber-500/40 transition">25% Внимание</button>
                         <button onclick="setBossHp(20)" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-red-900/70 hover:bg-red-800 text-red-100 border border-red-500/70 transition">20% ЯРОСТЬ!</button>
                         <button onclick="setBossHp(0)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-900/50 hover:bg-emerald-800/70 text-emerald-200 border border-emerald-500/40 transition">0% Победа</button>
                     </div>
                 </div>
 
-                <!-- Интерактивный симулятор полосы ХП -->
+                <!-- Симулятор ХП -->
                 <div class="space-y-3">
                     <div class="flex justify-between text-xs sm:text-sm font-semibold">
                         <span class="text-slate-400">Здоровье Кровавого Ло</span>
@@ -618,8 +715,7 @@
 
                     <div class="relative h-8 w-full bg-pwbg-950 rounded-xl overflow-hidden border border-slate-800 shadow-inner">
                         <div id="boss-hp-fill" class="h-full bg-gradient-to-r from-red-800 via-red-600 to-rose-500 transition-all duration-200" style="width: 100%;"></div>
-                        <!-- Маркер 20% -->
-                        <div class="absolute top-0 bottom-0 left-[20%] w-0.5 bg-gold-300 z-10 shadow-[0_0_8px_#f3d98b]"></div>
+                        <div class="absolute top-0 bottom-0 left-[20%] w-0.5 bg-gold-300 z-10 shadow-[0_0_8px_#f5dc93]"></div>
                         <div class="absolute top-1.5 left-[20%] translate-x-1.5 text-[10px] font-extrabold text-gold-300 uppercase tracking-wider z-10 drop-shadow">
                             20% Ярость
                         </div>
@@ -628,28 +724,20 @@
                     <input id="boss-hp-slider" type="range" min="0" max="100" value="100" class="boss-slider w-full">
                 </div>
 
-                <!-- Динамическое описание фазы -->
+                <!-- Описание текущей фазы -->
                 <div id="boss-phase-box" class="rounded-xl p-5 bg-pwbg-900/90 border border-slate-800 transition-all duration-300">
-                    <h4 id="boss-phase-title" class="font-bold text-gold-300 text-base sm:text-lg mb-1.5">Фаза 100% — 26%: Стабильный бой</h4>
+                    <h4 id="boss-phase-title" class="font-bold text-gold-300 text-base sm:text-lg mb-1.5">Фаза 100% — 26%: Стандартный раздамаг</h4>
                     <p id="boss-phase-desc" class="text-sm text-slate-300 leading-relaxed">
-                        Танк уверенно держит агр (отвернув босса от пати), прист ставит сферу, ДД спокойно бьют. Друид заранее следит за откатом <strong>Изгнания</strong>.
+                        Стандартный раздамаг, драки, вспышки 3 чи. Танк держит агр, прист (если есть) ставит сферу.
                     </p>
                 </div>
 
-                <!-- Два блока: Стандартная тактика и Тактика БЕЗ друида -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div class="p-4 rounded-xl bg-pwbg-900/80 border border-purple-500/35 space-y-1.5">
-                        <div class="text-xs font-bold uppercase tracking-wider text-purple-300">Стандартная тактика (с Друидом / чисткой)</div>
-                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                            На <strong class="text-red-400">20% ХП</strong> босс вешает баф Ярости. Друид моментально кидает <strong>Изгнание</strong> (или снимаете пухой с чисткой). После снятия бафа босс безопасно добивается.
-                        </p>
-                    </div>
-                    <div class="p-4 rounded-xl bg-amber-950/25 border border-amber-500/40 space-y-1.5">
-                        <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Что делать, если в пати НЕТ друида / чистки?</div>
-                        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                            На <strong>22–25% ХП</strong> притормозите урон и подкопите чи. Затем по команде ПЛа даёте <strong>драки + 3 чи + иммунки (6/12 сек) / черепаху танка</strong> и максимально быстро вливаете урон, чтобы шотнуть последние 20% ХП.
-                        </p>
-                    </div>
+                <!-- Тактика без друида -->
+                <div class="p-5 rounded-xl bg-amber-950/25 border border-amber-500/40 space-y-2">
+                    <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Тактика без друида</div>
+                    <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                        Если в пати нет друида, используйте <strong>пуху с абилкой снятия бафов</strong> (чисткой). Если чистки нет вообще — на 22–25% ХП накопите чи, а при бафе на 20% переживайте ярость через <strong>иммунки (6/12 сек), 3 чи и уверенность / чистую сферу на джинне</strong>, максимально быстро добивая босса под драки.
+                    </p>
                 </div>
             </div>
         </section>
@@ -658,115 +746,26 @@
 
     <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
         <div class="max-w-6xl mx-auto px-4">
-            Гайд по ГБП (Город Боевых Песен) для Perfect World 1.4.6 / Comeback PW • Лёгкого прохода и удачного фарма!
+            Гайд по ГБП (Город Боевых Песен) для Comeback PW 1.4.6 / 1.3.6 • Лёгкого прохода и удачного фарма!
         </div>
     </footer>
 
     <script>
         // ==========================================
-        // 1. БАЗА ДАННЫХ ЛОКАЦИЙ (ВКЛЮЧАЯ ЦЕНТР)
-        // ==========================================
-        const LOCATIONS = {
-            center: {
-                id: 'center',
-                name: 'Центр (НПС-Телепорт + 6-й страхующий)',
-                bossSub: 'Точка сбора и оперативной помощи',
-                difficulty: 'Координация',
-                diffClass: 'bg-gold-500/15 text-gold-300 border-gold-500/40',
-                dotColor: 'bg-gold-400 shadow-gold-400/50',
-                where: '6-й игрок стоит рядом с НПС-телепортером в Центре (или сразу помогает на Белой/Тёмной) и следит за чатом/голосом. Как только кто-то пишет «ХЕЛП [Цвет]» — мгновенно прыгает туда через ТП.',
-                classes: ['Прист', 'Танк', 'Сильный ДД'],
-                why: 'В пати 6 человек, а дорог всего 5. 6-й игрок нужен как мобильная скорая помощь: он может быстро прилететь на любую проседающую локацию, подхилить, перехватить гидру или помочь раздамажить пачку мобов.',
-                chatStr: 'Центр (6-й): стой у НПС-ТП, жди ХЕЛП в чат и прыгай помогать на просевший цвет!'
-            },
-            white: {
-                id: 'white',
-                name: 'Белая локация',
-                bossSub: 'Босс-генерал: Алая тень',
-                difficulty: 'Высокая динамика',
-                diffClass: 'bg-slate-200/15 text-slate-200 border-slate-300/40',
-                dotColor: 'bg-slate-200 shadow-slate-200/50',
-                where: 'Подойди к НПС-телепортеру → выбери «Белая» → пробеги вперёд в самое НАЧАЛО дороги (подальше от Шуй Чжи) → напиши «+» в чат.',
-                classes: ['Вар', 'Страж', 'Син'],
-                why: 'Здесь идут ближники быстро и пачками по 3 моба, а сама дорога короткая. Нужен сильный милишник с хорошими массами (Вар, Страж, Син), чтобы быстро раздамаживать пачки на подходе. Тонкому дальнику без контроля тут тяжело — мобы быстро добегают.',
-                chatStr: 'Белая: ТП Белая, встань в НАЧАЛЕ дороги (не у НПС!). Ближники по 3, бей массами!'
-            },
-            dark: {
-                id: 'dark',
-                name: 'Тёмная локация',
-                bossSub: 'Босс-генерал: Ловец душ',
-                difficulty: 'Опасна чисткой',
-                diffClass: 'bg-purple-500/15 text-purple-300 border-purple-500/40',
-                dotColor: 'bg-purple-500 shadow-purple-500/50',
-                where: 'Подойди к НПС-телепортеру → выбери «Тёмная» → пробеги в НАЧАЛО дороги подальше от Шуй Чжи → напиши «+» в чат.',
-                classes: ['Вар', 'Син', 'Страж', 'Плотный ДД'],
-                why: 'Ближники идут по одному по длинной дороге, но умеют ЧИСТИТЬ БАФЫ. Поэтому сюда нужен Вар, Син или плотный ДД, который уверенно живёт и бьёт даже на селфе. Хрупким интовикам без бафов тут легко случайно упасть.',
-                chatStr: 'Темная: ТП Темная, встань в НАЧАЛЕ дороги! Мобы чистят бафы, держись подальше от НПС.'
-            },
-            yellow: {
-                id: 'yellow',
-                name: 'Жёлтая локация',
-                bossSub: 'Босс-генерал: Тоскующий дракон',
-                difficulty: 'Для дальников',
-                diffClass: 'bg-amber-500/15 text-amber-300 border-amber-500/40',
-                dotColor: 'bg-amber-400 shadow-amber-400/50',
-                where: 'Подойди к НПС-телепортеру → выбери «Жёлтая» → встань в НАЧАЛЕ дороги подальше от Шуй Чжи → напиши «+» в чат.',
-                classes: ['Маг', 'Лук', 'Шам', 'Дру', 'Мист'],
-                why: 'Короткая дорога с ДАЛЬНИКАМИ, которые постоянно отбегают и вешают на себя ШИПЫ. Милишникам тут мучительно: приходится бегать за каждым мобом и получать урон от шипов. А Маг, Лук или Шам спокойно расстреливают их с места.',
-                chatStr: 'Желтая: ТП Желтая, встань в НАЧАЛЕ дороги! Дальники с шипами, расстреливай на подходе.'
-            },
-            blue: {
-                id: 'blue',
-                name: 'Синяя локация',
-                bossSub: 'Босс-генерал: Краснозубый',
-                difficulty: 'Комфортная',
-                diffClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
-                dotColor: 'bg-sky-400 shadow-sky-400/50',
-                where: 'Подойди к НПС-телепортеру → выбери «Синяя» → пробеги в НАЧАЛО дороги подальше от Шуй Чжи → напиши «+» в чат.',
-                classes: ['Маг', 'Лук', 'Дру', 'Шам', 'Мист'],
-                why: 'Длинная спокойная дорога с дальниками. Вторая идеальная локация для Мага, Лука, Друида или Шамана — мобы идут размеренно, их легко перехватывать и убивать далеко от НПС.',
-                chatStr: 'Синяя: ТП Синяя, встань в НАЧАЛЕ дороги! Спокойные дальники, бей далеко от Шуй Чжи.'
-            },
-            red: {
-                id: 'red',
-                name: 'Красная локация',
-                bossSub: 'Босс-генерал: Яростный дух',
-                difficulty: 'Самая простая',
-                diffClass: 'bg-red-500/15 text-red-300 border-red-500/40',
-                dotColor: 'bg-red-500 shadow-red-500/50',
-                where: 'Подойди к НПС-телепортеру → выбери «Красная» → пробеги в НАЧАЛО дороги подальше от Шуй Чжи → напиши «+» в чат.',
-                classes: ['Танк', 'Прист', 'Любой слабый по шмоту'],
-                why: 'Длинная дорога с простыми ближниками — самая лёгкая точка в ГБП. Сюда ставят Танка, Приста или самого слабого по экипировке игрока, чтобы не тратить сильных ДД на лёгкую дорогу.',
-                chatStr: 'Красная: ТП Красная, встань в НАЧАЛЕ дороги! Самая легкая лока, не бей массами у НПС.'
-            }
-        };
-
-        const ALL_CLASSES = ['Вар', 'Маг', 'Лук', 'Прист', 'Танк', 'Дру', 'Син', 'Шам', 'Страж', 'Мист'];
-
-        const CLASS_SUITABILITY = {
-            white:  { best: ['Вар', 'Страж', 'Син'], reason: 'нужны сильные массы по ближникам (пачки по 3)' },
-            dark:   { best: ['Вар', 'Син', 'Страж', 'Танк'], reason: 'мобы чистят бафы, нужен плотный класс' },
-            yellow: { best: ['Маг', 'Лук', 'Шам', 'Дру', 'Мист'], reason: 'дальники отбегают и вешают шипы — милишнику тяжело' },
-            blue:   { best: ['Маг', 'Лук', 'Дру', 'Шам', 'Мист'], reason: 'удобнее всего стоять дальнику' },
-            red:    { best: ['Танк', 'Прист', 'Мист', 'Дру', 'Вар', 'Страж', 'Син', 'Маг', 'Лук', 'Шам'], reason: 'самая простая дорога, подойдёт любой' },
-            backup: { best: ['Прист', 'Танк', 'Вар', 'Маг', 'Син', 'Страж', 'Лук', 'Дру', 'Шам', 'Мист'], reason: 'отлично на подстраховке' }
-        };
-
-        // ==========================================
-        // 2. УТИЛИТЫ: КОПИРОВАНИЕ И TOAST
+        // 1. УТИЛИТЫ: КОПИРОВАНИЕ (execCommand) И TOAST
         // ==========================================
         let toastTimer;
         function showToast(message = 'Скопировано!') {
             const toast = document.getElementById('toast');
             document.getElementById('toast-text').textContent = message;
-            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.remove('translate-y-24', 'opacity-0');
             clearTimeout(toastTimer);
             toastTimer = setTimeout(() => {
-                toast.classList.add('translate-y-20', 'opacity-0');
-            }, 2600);
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 2200);
         }
 
-        function copyText(text) {
+        function copyTextToClipboard(text) {
             const textarea = document.createElement('textarea');
             textarea.value = text;
             textarea.style.position = 'fixed';
@@ -775,41 +774,300 @@
             textarea.select();
             try {
                 document.execCommand('copy');
-                showToast('Скопировано!');
+                showToast('Скопировано в буфер обмена!');
             } catch (e) {
                 showToast('Не удалось скопировать');
             }
             document.body.removeChild(textarea);
         }
 
-        function copyElementText(elId) {
-            const el = document.getElementById(elId);
-            if (el) copyText(el.textContent);
+        function copyWithFeedback(btn, text) {
+            copyTextToClipboard(text);
+            if (!btn) return;
+            const origHtml = btn.dataset.origHtml || btn.innerHTML;
+            btn.dataset.origHtml = origHtml;
+            btn.innerHTML = 'Скопировано ✓';
+            btn.classList.add('!bg-emerald-600', '!text-white', '!border-emerald-400');
+            clearTimeout(btn._feedbackTimer);
+            btn._feedbackTimer = setTimeout(() => {
+                btn.innerHTML = origHtml;
+                btn.classList.remove('!bg-emerald-600', '!text-white', '!border-emerald-400');
+            }, 1500);
         }
 
         // ==========================================
-        // 3. ЧЕК-ЛИСТ ПОДГОТОВКИ
+        // 2. РАЗДЕЛ 1: КРИЧАЛКИ В МИР И ГОРН (1.4.6 / 1.3.6)
         // ==========================================
+        const SHOUTS_DATA = {
+            '146': {
+                tip: 'На 1.4.6 (р8р / Нирвана / Морай) прист не обязателен, но на кричалку без фильтра часто просятся слабые твины. Используйте мягкий фильтр «шифт пухи в ПМ», чтобы контролировать состав.',
+                categories: [
+                    {
+                        title: 'Идеальный сбор (мягкий фильтр через шифт)',
+                        badge: 'Мир',
+                        badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                        accent: 'border-l-gold-400',
+                        items: [
+                            'В ГБП фулл до Ло нужны ДД и чистка! Знать ТП не надо, всё распишу. Шифт пухи в ПМ',
+                            'ГБП фулл до Ло (титулы/фарм)! Нужны бодрые ДД, по ТП проведу. + и шифт в ПМ',
+                            'Собираю ГБП до Ло! Миражи с меня, гайд по ТП дам. Нужны ДД с уроном, шифт в ПМ'
+                        ]
+                    },
+                    {
+                        title: 'Когда 1–2 слабых уже в пати (добор сильных)',
+                        badge: 'Мир',
+                        badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                        accent: 'border-l-amber-400',
+                        items: [
+                            'В ГБП фулл до Ло нужны сильные ДД (р8р/нирвана/морай) на сложные локи! Шифт в ПМ',
+                            'ГБП до Ло, добор: нужен мощный масс-ДД (Страж/Вар) на Белую и старт! Шифт в ПМ',
+                            'В ГБП фулл до Ло нужны +2 крепких ДД и чистка, по ТП всё расскажу. Шифт в ПМ'
+                        ]
+                    },
+                    {
+                        title: 'Упор на титулы и новичков (с шифтом)',
+                        badge: 'Мир',
+                        badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                        accent: 'border-l-emerald-400',
+                        items: [
+                            'Кто хочет закрыть титулы в ГБП? Идём до Ло! Знать ТП не надо, всё распишу. Шифт в ПМ',
+                            'ГБП фулл до Ло для тех, кто ни разу не был! Скину карту ТП, не вайпнемся. + и шифт'
+                        ]
+                    },
+                    {
+                        title: 'Для Горна (отсев голых твинов)',
+                        badge: 'Горн',
+                        badgeClass: 'bg-red-500/15 text-red-300 border-red-500/40',
+                        accent: 'border-l-red-400',
+                        items: [
+                            'Собираю ГБП фулл до Ло! Нужны ДД с хорошим уроном и чистка (прист не обязателен). Знать ТП не надо — всё распишу, миражи с меня! Шифт пухи в ПМ',
+                            'Кто давно хотел закрыть титулы в ГБП? Идём до Ло! Скину понятный гайд по ТП, пройдём без вайпов! Нужны ДД и чистка, шифт в ПМ'
+                        ]
+                    }
+                ]
+            },
+            '136': {
+                tip: 'На 1.3.6 всего 6 классов (Обор, Вар, Прист, Дру, Маг, Лук), нет р8р/Нирваны/Морая — Прист, Танк и Друид обязательны.',
+                categories: [
+                    {
+                        title: 'Грамотный сбор с нуля',
+                        badge: 'Мир',
+                        badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                        accent: 'border-l-gold-400',
+                        items: [
+                            'В ГБП фулл (до Ло) нужны: Танк, Прист, Вар, Дру и ДД (Маг/Лук) 95+. Миражи есть, + в ПМ'
+                        ]
+                    },
+                    {
+                        title: 'Добор ключевых ролей',
+                        badge: 'Мир',
+                        badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                        accent: 'border-l-sky-400',
+                        items: [
+                            'ГБП фулл до Ло, добор: Прист + Дру (чистка) + ДД. По телепортам всё объясню! + в ПМ'
+                        ]
+                    },
+                    {
+                        title: 'Если в мире тихо (мягкий сбор)',
+                        badge: 'Мир',
+                        badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                        accent: 'border-l-purple-400',
+                        items: [
+                            'В ГБП до Ло нужны любые 90+ (очень ждём Приста и Танка). Скину схему ТП, пройдём спокойно. + в ПМ'
+                        ]
+                    },
+                    {
+                        title: 'Для Горна',
+                        badge: 'Горн',
+                        badgeClass: 'bg-red-500/15 text-red-300 border-red-500/40',
+                        accent: 'border-l-red-400',
+                        items: [
+                            'Собираю ГБП фулл (1.3.6)! Нужны Танк, Прист, Дру и ДД 95+. Миражи есть, гайд по ТП дам. Плюсуем!'
+                        ]
+                    }
+                ]
+            }
+        };
+
+        function renderShouts(version) {
+            const data = SHOUTS_DATA[version];
+            if (!data) return;
+
+            document.getElementById('version-tip-text').textContent = data.tip;
+
+            const extra146 = document.getElementById('extra-146-blocks');
+            if (extra146) {
+                extra146.classList.toggle('hidden', version !== '146');
+            }
+
+            // Обновление стиля кнопок версий
+            document.querySelectorAll('.ver-tab').forEach(btn => {
+                if (btn.dataset.ver === version) {
+                    btn.className = 'ver-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 shadow-md';
+                } else {
+                    btn.className = 'ver-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition text-slate-300 hover:text-gold-300';
+                }
+            });
+
+            const container = document.getElementById('shouts-container');
+            container.innerHTML = data.categories.map((cat, catIdx) => `
+                <div class="fantasy-card rounded-2xl p-4 sm:p-5 border-l-4 ${cat.accent} space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h3 class="text-sm sm:text-base font-bold text-gold-300 tracking-wide">${cat.title}</h3>
+                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider border ${cat.badgeClass}">${cat.badge}</span>
+                    </div>
+                    <div class="space-y-2.5">
+                        ${cat.items.map((text, itemIdx) => `
+                            <div class="p-3 sm:p-3.5 rounded-xl bg-pwbg-950/90 border border-slate-800/90 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:border-gold-500/35 transition">
+                                <div class="min-w-0 flex-1 space-y-1.5">
+                                    <div class="text-xs sm:text-sm text-slate-100 font-medium leading-relaxed break-words">${text}</div>
+                                    <div class="flex flex-wrap items-center gap-1.5">
+                                        <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border ${cat.badgeClass}">${cat.badge}</span>
+                                        <span class="px-2 py-0.5 rounded-md text-[11px] font-mono font-semibold bg-pwbg-800 text-slate-300 border border-slate-700">${text.length} симв.</span>
+                                    </div>
+                                </div>
+                                <button data-ver="${version}" data-cat="${catIdx}" data-item="${itemIdx}" class="shout-copy-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-gold-600 to-gold-400 text-pwbg-950 hover:brightness-110 transition shadow-md shrink-0">
+                                    Копировать
+                                </button>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+
+            container.querySelectorAll('.shout-copy-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const txt = SHOUTS_DATA[btn.dataset.ver].categories[btn.dataset.cat].items[btn.dataset.item];
+                    copyWithFeedback(btn, txt);
+                });
+            });
+        }
+
+        document.querySelectorAll('.ver-tab').forEach(btn => {
+            btn.addEventListener('click', () => renderShouts(btn.dataset.ver));
+        });
+        renderShouts('146');
+
+        // ==========================================
+        // 3. РАЗДЕЛ 2: ЧЕК-ЛИСТ ПОДГОТОВКИ (localStorage)
+        // ==========================================
+        const PREP_STORAGE_KEY = 'gbp_prep_checklist_v1';
         const prepChecks = document.querySelectorAll('.prep-check');
+
+        function loadPrepState() {
+            try {
+                const saved = JSON.parse(localStorage.getItem(PREP_STORAGE_KEY) || '{}');
+                prepChecks.forEach(chk => {
+                    chk.checked = Boolean(saved[chk.dataset.prepId]);
+                });
+            } catch (e) {}
+            updatePrepProgress();
+        }
+
+        function savePrepState() {
+            const state = {};
+            prepChecks.forEach(chk => {
+                state[chk.dataset.prepId] = chk.checked;
+            });
+            try {
+                localStorage.setItem(PREP_STORAGE_KEY, JSON.stringify(state));
+            } catch (e) {}
+            updatePrepProgress();
+        }
+
         function updatePrepProgress() {
             const total = prepChecks.length;
             const checked = Array.from(prepChecks).filter(c => c.checked).length;
             document.getElementById('prep-progress-text').textContent = `${checked} / ${total} готово`;
             document.getElementById('prep-progress-bar').style.width = `${(checked / total) * 100}%`;
         }
-        prepChecks.forEach(chk => chk.addEventListener('change', updatePrepProgress));
+
+        prepChecks.forEach(chk => chk.addEventListener('change', savePrepState));
+        document.getElementById('reset-prep-btn').addEventListener('click', () => {
+            prepChecks.forEach(chk => chk.checked = false);
+            savePrepState();
+            showToast('Чек-лист сброшен');
+        });
+        loadPrepState();
 
         // ==========================================
-        // 4. ИНТЕРАКТИВНАЯ КАРТА ТЕЛЕПОРТОВ
+        // 4. РАЗДЕЛ 3: ИНТЕРАКТИВНАЯ КАРТА ТЕЛЕПОРТОВ
         // ==========================================
+        const LOCATIONS = {
+            center: {
+                name: 'Центр (Старт / ТП)',
+                bossSub: 'НПС-телепортеры и позиция 6-го страхующего',
+                difficulty: 'Координация',
+                diffClass: 'bg-gold-500/15 text-gold-300 border-gold-500/40',
+                dotColor: 'bg-gold-400 shadow-gold-400/50',
+                where: 'Точка старта данжа и НПС-телепортеры на все 5 стихий. Здесь стоит 6-й страхующий игрок и ждёт сообщений «ХЕЛП» в чат, чтобы мгновенно прыгнуть на помощь.',
+                classes: ['Прист', 'Танк', 'Сильный ДД'],
+                why: 'В пати 6 человек, а дорог 5. 6-й игрок страхует любую проседающую локацию, помогает перехватывать гидру или быстро раздамаживать пачку мобов.',
+                chatStr: 'Центр (6-й): стой у НПС-ТП, жди ХЕЛП в чат и сразу прыгай на нужный цвет!'
+            },
+            white: {
+                name: 'Белая локация',
+                bossSub: 'Босс-генерал: Алая тень',
+                difficulty: 'Высокая динамика',
+                diffClass: 'bg-slate-200/15 text-slate-200 border-slate-300/40',
+                dotColor: 'bg-slate-200 shadow-slate-200/50',
+                where: 'Ближники, бегут быстро пачками по 3, короткая дорога. Вставайте в самом начале дороги подальше от Шуй Чжи.',
+                classes: ['Вар', 'Страж', 'Син'],
+                why: 'Нужно моментально перехватывать быстрые пачки в начале дороги и заливать их массами, пока они не добежали до НПС.',
+                chatStr: 'Белая: ТП Белая, встань в НАЧАЛЕ дороги! Ближники по 3, бей массами!'
+            },
+            dark: {
+                name: 'Тёмная локация',
+                bossSub: 'Босс-генерал: Ловец душ',
+                difficulty: 'Чистка бафов',
+                diffClass: 'bg-purple-500/15 text-purple-300 border-purple-500/40',
+                dotColor: 'bg-purple-500 shadow-purple-500/50',
+                where: 'Ближники, идут по одному, длинная дорога, могут чистить бафы.',
+                classes: ['Вар', 'Син', 'Плотный ДД'],
+                why: 'Чистка бафов опасна для «ватных» классов, поэтому здесь нужен живучий ДД с хорошим селф-дефом или самохилом.',
+                chatStr: 'Темная: ТП Темная, встань в НАЧАЛЕ дороги! Мобы чистят бафы, осторожно.'
+            },
+            yellow: {
+                name: 'Жёлтая локация',
+                bossSub: 'Босс-генерал: Тоскующий дракон',
+                difficulty: 'Дальники + шипы',
+                diffClass: 'bg-amber-500/15 text-amber-300 border-amber-500/40',
+                dotColor: 'bg-amber-400 shadow-amber-400/50',
+                where: 'Дальники, отбегают и вешают шипы, короткая дорога.',
+                classes: ['Маг', 'Лук', 'Шам', 'Дру', 'Мист'],
+                why: 'Ближники теряют время на беготню за отбегающими мобами и бьются об шипы, а дальники спокойно расстреливают их с места.',
+                chatStr: 'Желтая: ТП Желтая, встань в НАЧАЛЕ дороги! Дальники с шипами, бей с места.'
+            },
+            blue: {
+                name: 'Синяя локация',
+                bossSub: 'Босс-генерал: Краснозубый',
+                difficulty: 'Комфортная',
+                diffClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40',
+                dotColor: 'bg-sky-400 shadow-sky-400/50',
+                where: 'Дальники, длинная дорога, идут спокойно.',
+                classes: ['Маг', 'Лук', 'Дру', 'Шам'],
+                why: 'Дальний бой позволяет быстро и безопасно зачищать мобов ещё на подходе, далеко от Шуй Чжи.',
+                chatStr: 'Синяя: ТП Синяя, встань в НАЧАЛЕ дороги! Спокойные дальники, бей заранее.'
+            },
+            red: {
+                name: 'Красная локация',
+                bossSub: 'Босс-генерал: Яростный дух',
+                difficulty: 'Самая простая',
+                diffClass: 'bg-red-500/15 text-red-300 border-red-500/40',
+                dotColor: 'bg-red-500 shadow-red-500/50',
+                where: 'Ближники, длинная дорога — самая простая локация в ГБП.',
+                classes: ['Танк', 'Прист', 'Слабый по шмоту игрок'],
+                why: 'Низкий темп волн и длинная дорога дают много времени на убийство мобов — идеально для саппорта или твина.',
+                chatStr: 'Красная: ТП Красная, встань в НАЧАЛЕ дороги! Самая легкая лока, не бей у НПС.'
+            }
+        };
+
         let currentLocKey = 'white';
-
         function selectLocation(key) {
             const data = LOCATIONS[key];
             if (!data) return;
             currentLocKey = key;
 
-            // Подсветка узлов на SVG
             document.querySelectorAll('.map-node').forEach(node => {
                 const ring = node.querySelector('.active-ring');
                 if (node.dataset.loc === key) ring.classList.remove('hidden');
@@ -828,7 +1086,6 @@
                 }
             });
 
-            // Заполнение карточки
             document.getElementById('loc-dot').className = `w-4 h-4 rounded-full shadow-lg shrink-0 ${data.dotColor}`;
             document.getElementById('loc-title').textContent = data.name;
             document.getElementById('loc-boss-sub').textContent = data.bossSub;
@@ -843,55 +1100,60 @@
                 `<span class="px-3 py-1 rounded-lg text-xs font-semibold bg-pwbg-800 border border-gold-500/35 text-gold-300">${c}</span>`
             ).join('');
 
-            const chatPreview = document.getElementById('loc-chat-preview');
-            chatPreview.textContent = data.chatStr;
+            document.getElementById('loc-chat-preview').textContent = data.chatStr;
             const lenEl = document.getElementById('loc-chat-len');
             lenEl.textContent = `${data.chatStr.length}/80`;
-            lenEl.className = data.chatStr.length <= 80 ? 'font-mono text-emerald-400 font-semibold' : 'font-mono text-amber-400 font-semibold';
+            lenEl.className = data.chatStr.length <= 80 ? 'font-mono text-emerald-400 font-semibold' : 'font-mono text-red-400 font-semibold';
         }
 
         document.querySelectorAll('.map-node, .loc-pill').forEach(el => {
             el.addEventListener('click', () => selectLocation(el.dataset.loc));
         });
-        document.getElementById('copy-loc-btn').addEventListener('click', () => {
-            copyText(LOCATIONS[currentLocKey].chatStr);
+        document.getElementById('copy-loc-btn').addEventListener('click', function () {
+            copyWithFeedback(this, LOCATIONS[currentLocKey].chatStr);
         });
         selectLocation('white');
 
         // ==========================================
-        // 5. КОНСТРУКТОР ПАТИ + 3 РЕЖИМА КОПИРОВАНИЯ
+        // 5. РАЗДЕЛ 4: КОНСТРУКТОР ПАТИ ДЛЯ ПЛА
         // ==========================================
+        const ALL_CLASSES = ['Маг', 'Вар', 'Страж', 'Син', 'Лук', 'Шам', 'Дру', 'Мист', 'Танк', 'Прист'];
+
+        const CLASS_SUITABILITY = {
+            white:  { best: ['Вар', 'Страж', 'Син'], reason: 'нужны сильные массы по быстрым пачкам ближников' },
+            dark:   { best: ['Вар', 'Син', 'Страж', 'Танк'], reason: 'мобы чистят бафы, нужен живучий ДД' },
+            yellow: { best: ['Маг', 'Лук', 'Шам', 'Дру', 'Мист'], reason: 'дальники отбегают и вешают шипы' },
+            blue:   { best: ['Маг', 'Лук', 'Дру', 'Шам', 'Мист'], reason: 'удобнее стоять дальнику' },
+            red:    { best: ALL_CLASSES, reason: 'самая простая локация' },
+            backup: { best: ALL_CLASSES, reason: 'подходит на подстраховку' }
+        };
+
         const PARTY_SLOTS = [
-            { id: 'white',  short: 'Бел',   label: 'Белая (Алая тень)',        dot: 'bg-slate-200',  defaultClass: 'Вар' },
-            { id: 'dark',   short: 'Темн',  label: 'Тёмная (Ловец душ)',       dot: 'bg-purple-500', defaultClass: 'Син' },
-            { id: 'yellow', short: 'Желт',  label: 'Жёлтая (Тоск. дракон)',    dot: 'bg-amber-400',  defaultClass: 'Маг' },
-            { id: 'blue',   short: 'Син',   label: 'Синяя (Краснозубый)',      dot: 'bg-sky-400',    defaultClass: 'Дру' },
-            { id: 'red',    short: 'Красн', label: 'Красная (Яростный дух)',   dot: 'bg-red-500',    defaultClass: 'Танк' },
-            { id: 'backup', short: 'Хелп',  label: '6-й игрок (Страховка)',    dot: 'bg-gold-400',   defaultClass: 'Прист' }
+            { id: 'white',  label: 'Белая (Алая тень)',      dot: 'bg-slate-200',  defaultClass: 'Вар' },
+            { id: 'dark',   label: 'Тёмная (Ловец душ)',     dot: 'bg-purple-500', defaultClass: 'Син' },
+            { id: 'yellow', label: 'Жёлтая (Тоск. дракон)',  dot: 'bg-amber-400',  defaultClass: 'Маг' },
+            { id: 'blue',   label: 'Синяя (Краснозубый)',    dot: 'bg-sky-400',    defaultClass: 'Дру' },
+            { id: 'red',    label: 'Красная (Яростный дух)', dot: 'bg-red-500',    defaultClass: 'Танк' },
+            { id: 'backup', label: '6-й страхующий (Центр)', dot: 'bg-gold-400',   defaultClass: 'Прист' }
         ];
 
         function renderPartySlots() {
             const container = document.getElementById('party-slots-container');
-            container.innerHTML = PARTY_SLOTS.map(slot => {
-                const opts = ALL_CLASSES.map(c =>
-                    `<option value="${c}" ${c === slot.defaultClass ? 'selected' : ''}>${c}</option>`
-                ).join('');
-                return `
-                    <div class="p-4 rounded-xl bg-pwbg-900/90 border border-slate-800 space-y-2.5" data-slot="${slot.id}">
-                        <div class="flex items-center gap-2">
-                            <span class="w-3 h-3 rounded-full ${slot.dot} shrink-0"></span>
-                            <span class="font-bold text-sm text-slate-100">${slot.label}</span>
-                        </div>
-                        <div class="grid grid-cols-5 gap-2">
-                            <select class="party-class col-span-2 bg-pwbg-800 border border-slate-700 rounded-lg px-2 py-2 text-xs sm:text-sm text-gold-300 font-semibold focus:outline-none focus:border-gold-500">
-                                ${opts}
-                            </select>
-                            <input type="text" placeholder="Ник игрока" class="party-nick col-span-3 bg-pwbg-950 border border-slate-700 rounded-lg px-2.5 py-2 text-xs sm:text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-gold-500">
-                        </div>
-                        <div class="suit-badge text-xs font-medium leading-snug"></div>
+            container.innerHTML = PARTY_SLOTS.map(slot => `
+                <div class="p-4 rounded-xl bg-pwbg-900/90 border border-slate-800 space-y-2.5" data-slot="${slot.id}">
+                    <div class="flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full ${slot.dot} shrink-0"></span>
+                        <span class="font-bold text-sm text-slate-100">${slot.label}</span>
                     </div>
-                `;
-            }).join('');
+                    <div class="grid grid-cols-5 gap-2">
+                        <select class="party-class col-span-2 bg-pwbg-800 border border-slate-700 rounded-lg px-2 py-2 text-xs sm:text-sm text-gold-300 font-semibold focus:outline-none focus:border-gold-500">
+                            ${ALL_CLASSES.map(c => `<option value="${c}" ${c === slot.defaultClass ? 'selected' : ''}>${c}</option>`).join('')}
+                        </select>
+                        <input type="text" placeholder="Ник игрока" class="party-nick col-span-3 bg-pwbg-950 border border-slate-700 rounded-lg px-2.5 py-2 text-xs sm:text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-gold-500">
+                    </div>
+                    <div class="suit-badge text-xs font-medium leading-snug"></div>
+                </div>
+            `).join('');
 
             container.querySelectorAll('.party-class, .party-nick').forEach(el => {
                 el.addEventListener('input', updatePartyOutputs);
@@ -903,8 +1165,7 @@
         function getPartyData() {
             const data = {};
             document.querySelectorAll('#party-slots-container > div').forEach(card => {
-                const id = card.dataset.slot;
-                data[id] = {
+                data[card.dataset.slot] = {
                     cls: card.querySelector('.party-class').value,
                     nick: card.querySelector('.party-nick').value.trim()
                 };
@@ -915,23 +1176,19 @@
         function updatePartyOutputs() {
             const data = getPartyData();
 
-            // 1. Подсказки пригодности класса
             document.querySelectorAll('#party-slots-container > div').forEach(card => {
                 const id = card.dataset.slot;
                 const cls = data[id].cls;
-                const badge = card.querySelector('.suit-badge');
                 const rule = CLASS_SUITABILITY[id];
+                const badge = card.querySelector('.suit-badge');
                 if (rule.best.includes(cls)) {
-                    badge.innerHTML = `<span class="text-emerald-400">✓ Идеально</span>`;
+                    badge.innerHTML = `<span class="text-emerald-400">✓ Подходит отлично</span>`;
                 } else {
                     badge.innerHTML = `<span class="text-amber-300">⚠ Сложновато: ${rule.reason}</span>`;
                 }
             });
 
-            // Форматирование короткого имени для чата PW
             const fmtShort = (item) => item.nick ? `${item.nick}(${item.cls})` : item.cls;
-
-            // 2. Вкладка 1: Игровой чат PW (4 короткие строки до ~80 симв.)
             const pwLines = [
                 {
                     title: 'Строка 1 (Белая / Тёмная / Жёлтая)',
@@ -939,7 +1196,7 @@
                 },
                 {
                     title: 'Строка 2 (Синяя / Красная / Страховка)',
-                    text: `ГБП ТП: Син-${fmtShort(data.blue)} | Красн-${fmtShort(data.red)} | Страх-${fmtShort(data.backup)}`
+                    text: `ГБП ТП: Син-${fmtShort(data.blue)} | Красн-${fmtShort(data.red)} | Хелп-${fmtShort(data.backup)}`
                 },
                 {
                     title: 'Строка 3 (Старт и правила защиты)',
@@ -947,7 +1204,7 @@
                 },
                 {
                     title: 'Строка 4 (Этап 2: Генералы)',
-                    text: `После 180/180 все в центр! Идем вместе по дорогам, бьем ВСЕХ мобов!`
+                    text: `После 180/180 все в центр! Чистим дороги к генералам, мобов НЕ пропускаем!`
                 }
             ];
 
@@ -972,14 +1229,12 @@
 
             document.querySelectorAll('.copy-pw-line').forEach(btn => {
                 btn.addEventListener('click', () => {
-                    const idx = Number(btn.dataset.pwIdx);
-                    copyText(pwLines[idx].text);
+                    copyWithFeedback(btn, pwLines[Number(btn.dataset.pwIdx)].text);
                 });
             });
 
-            // 3. Вкладка 2: Discord
             const fmtFull = (item) => item.nick ? `**${item.nick}** (${item.cls})` : `**${item.cls}**`;
-            const discordText = [
+            document.getElementById('discord-output').textContent = [
                 `⚔️ **ГБП (Город Боевых Песен) — Распределение пати**`,
                 `⚪ **Белая (Алая тень):** ${fmtFull(data.white)}`,
                 `🟣 **Тёмная (Ловец душ):** ${fmtFull(data.dark)}`,
@@ -991,14 +1246,12 @@
                 `📌 **Правила:**`,
                 `1️⃣ Прыгаем на свой цвет, встаём в **НАЧАЛЕ** дороги и ставим «+» в чат.`,
                 `2️⃣ **Не бьём массами** рядом с Шуй Чжи, отводим Духа гидры.`,
-                `3️⃣ После **180/180** все в центр → зачищаем дороги (мобов **не пропускать!**).`,
+                `3️⃣ После **180/180** все в центр → чистим дороги (мобов **не пропускать!**).`,
                 `4️⃣ На **Кровавом Ло** при **20% ХП** — сразу чистка (Изгнание)!`
             ].join('\n');
-            document.getElementById('discord-output').textContent = discordText;
 
-            // 4. Вкладка 3: TeamSpeak
             const fmtTS = (item) => item.nick ? `${item.nick} [${item.cls}]` : `[${item.cls}]`;
-            const tsText = [
+            document.getElementById('ts-output').textContent = [
                 `=== ГБП: РАСПРЕДЕЛЕНИЕ ===`,
                 `Белая:   ${fmtTS(data.white)}`,
                 `Тёмная:  ${fmtTS(data.dark)}`,
@@ -1009,24 +1262,18 @@
                 `---`,
                 `Старт после 5 плюсов. У НПС массы не бьём. По дорогам бьём ВСЕХ мобов. Ло на 20% чистим!`
             ].join('\n');
-            document.getElementById('ts-output').textContent = tsText;
         }
 
-        // Авто-расстановка по классам
         document.getElementById('auto-assign-btn').addEventListener('click', () => {
-            const current = Object.values(getPartyData());
-            // Приоритет слотов: сначала самые требовательные
+            const pool = Object.values(getPartyData());
             const slotOrder = ['white', 'yellow', 'dark', 'blue', 'red', 'backup'];
             const assigned = {};
-            const pool = [...current];
-
             slotOrder.forEach(slotId => {
                 const bestList = CLASS_SUITABILITY[slotId].best;
-                let foundIdx = pool.findIndex(p => bestList.includes(p.cls));
-                if (foundIdx === -1) foundIdx = 0;
-                assigned[slotId] = pool.splice(foundIdx, 1)[0];
+                let idx = pool.findIndex(p => bestList.includes(p.cls));
+                if (idx === -1) idx = 0;
+                assigned[slotId] = pool.splice(idx, 1)[0];
             });
-
             document.querySelectorAll('#party-slots-container > div').forEach(card => {
                 const id = card.dataset.slot;
                 card.querySelector('.party-class').value = assigned[id].cls;
@@ -1036,108 +1283,86 @@
             showToast('Пати оптимально расставлена по классам!');
         });
 
-        // Переключение вкладок вывода
+        document.getElementById('reset-party-btn').addEventListener('click', () => {
+            renderPartySlots();
+            showToast('Конструктор пати сброшен');
+        });
+
         document.querySelectorAll('.output-tab').forEach(tab => {
             tab.addEventListener('click', () => {
                 const target = tab.dataset.tab;
                 document.querySelectorAll('.output-tab').forEach(t => {
-                    t.classList.remove('active-tab', 'bg-gold-500/20', 'text-gold-300', 'border-gold-500/60');
-                    t.classList.add('bg-pwbg-900', 'text-slate-400', 'border-slate-800');
+                    t.className = 'output-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition border bg-pwbg-900 text-slate-400 border-slate-800 hover:text-gold-300';
                 });
-                tab.classList.add('active-tab', 'bg-gold-500/20', 'text-gold-300', 'border-gold-500/60');
-                tab.classList.remove('bg-pwbg-900', 'text-slate-400', 'border-slate-800');
-
+                tab.className = 'output-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition border bg-gold-500/20 text-gold-300 border-gold-500/60';
                 document.querySelectorAll('.output-panel').forEach(p => p.classList.add('hidden'));
                 document.getElementById(`tab-${target}`).classList.remove('hidden');
             });
         });
-        // Инициализация стилей вкладок
         document.querySelector('.output-tab[data-tab="pw"]').click();
         renderPartySlots();
 
         // ==========================================
-        // 6. ТРЕКЕР 5 ГЕНЕРАЛОВ (ЭТАП 2)
+        // 6. РАЗДЕЛ 5: 5 ГЕНЕРАЛОВ (КЛИКАБЕЛЬНЫЕ КАРТОЧКИ)
         // ==========================================
         const GENERALS = [
-            {
-                id: 'red',
-                colorName: '1. Красная',
-                boss: 'Яростный дух',
-                border: 'border-t-red-500',
-                badge: 'text-red-400',
-                mechanics: 'Физ-АОЕ. Самый простой генерал. Танк держит, прист в сфере, ДД заливают под драки.'
-            },
-            {
-                id: 'blue',
-                colorName: '2. Синяя',
-                boss: 'Краснозубый',
-                border: 'border-t-sky-400',
-                badge: 'text-sky-400',
-                mechanics: 'Маг-АОЕ и раскол. Присту и ДД стоять на максимальной дистанции, следить за мобами по пути.'
-            },
-            {
-                id: 'yellow',
-                colorName: '3. Жёлтая',
-                boss: 'Тоскующий дракон',
-                border: 'border-t-amber-400',
-                badge: 'text-amber-400',
-                mechanics: 'Станы и сильное АОЕ. Танк разворачивает босса от пати, прист держит сферу и рассеивает.'
-            },
-            {
-                id: 'dark',
-                colorName: '4. Тёмная',
-                boss: 'Ловец душ',
-                border: 'border-t-purple-500',
-                badge: 'text-purple-400',
-                mechanics: 'Чистка бафов! Перед пулом перебафайтесь после зачистки дороги, танку держать черепаху/иммун.'
-            },
-            {
-                id: 'white',
-                colorName: '5. Белая',
-                boss: 'Алая тень',
-                border: 'border-t-slate-300',
-                badge: 'text-slate-200',
-                mechanics: 'Быстрые атаки и АОЕ. После убийства 5-го генерала открывается финальный бой с Кровавым Ло.'
-            }
+            { id: 'white',  colorName: 'Белая',   boss: 'Алая тень',         border: 'border-t-slate-300',  badge: 'text-slate-200',  mechanics: 'Быстрые физ-атаки и АОЕ. Танк держит, ДД заливают под драки.' },
+            { id: 'dark',   colorName: 'Тёмная',  boss: 'Ловец душ',         border: 'border-t-purple-500', badge: 'text-purple-400', mechanics: 'Чистит бафы! Перед пулом перебафайтесь, держите защитные скиллы.' },
+            { id: 'yellow', colorName: 'Жёлтая',  boss: 'Тоскующий дракон',  border: 'border-t-amber-400',  badge: 'text-amber-400',  mechanics: 'Станы и сильное АОЕ. Разворачивайте босса от пати.' },
+            { id: 'blue',   colorName: 'Синяя',   boss: 'Краснозубый',       border: 'border-t-sky-400',    badge: 'text-sky-400',    mechanics: 'Маг-АОЕ и раскол. Дальникам стоять на максимальной дистанции.' },
+            { id: 'red',    colorName: 'Красная', boss: 'Яростный дух',      border: 'border-t-red-500',    badge: 'text-red-400',    mechanics: 'Физ-АОЕ, самый простой генерал. Убедитесь, что убиты все мобы по дороге.' }
         ];
+
+        const killedGenerals = new Set();
 
         function renderGenerals() {
             const grid = document.getElementById('generals-grid');
-            grid.innerHTML = GENERALS.map(g => `
-                <div class="p-4 rounded-xl bg-pwbg-900/90 border border-slate-800 border-t-4 ${g.border} flex flex-col justify-between gap-3">
-                    <div>
-                        <div class="text-xs font-bold uppercase ${g.badge} mb-1">${g.colorName}</div>
-                        <h4 class="font-bold text-slate-100 text-base">${g.boss}</h4>
-                        <p class="text-xs text-slate-400 mt-2 leading-relaxed">${g.mechanics}</p>
+            grid.innerHTML = GENERALS.map(g => {
+                const isDone = killedGenerals.has(g.id);
+                return `
+                    <div data-gen="${g.id}" class="gen-card cursor-pointer select-none p-4 rounded-xl border border-t-4 ${g.border} ${isDone ? 'bg-emerald-950/35 border-emerald-500/60' : 'bg-pwbg-900/90 border-slate-800 hover:border-gold-500/40'} flex flex-col justify-between gap-3 transition">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-1">
+                                <span class="text-xs font-bold uppercase ${g.badge}">${g.colorName}</span>
+                                <span class="text-xs font-bold ${isDone ? 'text-emerald-400' : 'text-slate-500'}">${isDone ? 'Убит ✓' : 'Жив'}</span>
+                            </div>
+                            <h4 class="font-bold text-slate-100 text-base">${g.boss}</h4>
+                            <p class="text-xs text-slate-400 mt-2 leading-relaxed">${g.mechanics}</p>
+                        </div>
+                        <div class="pt-2.5 border-t border-slate-800/80 text-xs font-semibold ${isDone ? 'text-emerald-300' : 'text-slate-400'}">
+                            ${isDone ? 'Нажмите, чтобы снять отметку' : 'Нажмите, когда убьёте'}
+                        </div>
                     </div>
-                    <label class="flex items-center gap-2 pt-2.5 border-t border-slate-800/80 text-xs font-semibold text-slate-200 cursor-pointer hover:text-emerald-300">
-                        <input type="checkbox" class="gen-check w-4 h-4 rounded accent-emerald-500 cursor-pointer">
-                        <span>Генерал убит</span>
-                    </label>
-                </div>
-            `).join('');
+                `;
+            }).join('');
 
-            document.querySelectorAll('.gen-check').forEach(chk => {
-                chk.addEventListener('change', updateGenProgress);
+            grid.querySelectorAll('.gen-card').forEach(card => {
+                card.addEventListener('click', () => {
+                    const id = card.dataset.gen;
+                    if (killedGenerals.has(id)) killedGenerals.delete(id);
+                    else killedGenerals.add(id);
+                    updateGenProgress();
+                    renderGenerals();
+                });
             });
         }
 
         function updateGenProgress() {
-            const checks = document.querySelectorAll('.gen-check');
-            const done = Array.from(checks).filter(c => c.checked).length;
+            const done = killedGenerals.size;
             document.getElementById('gen-progress-text').textContent = `${done} / 5 убито`;
             document.getElementById('gen-progress-bar').style.width = `${(done / 5) * 100}%`;
         }
 
         document.getElementById('reset-gen-btn').addEventListener('click', () => {
-            document.querySelectorAll('.gen-check').forEach(c => c.checked = false);
+            killedGenerals.clear();
             updateGenProgress();
+            renderGenerals();
             showToast('Трекер генералов сброшен');
         });
         renderGenerals();
 
         // ==========================================
-        // 7. СИМУЛЯТОР ХП КРОВАВОГО ЛО
+        // 7. РАЗДЕЛ 6: СИМУЛЯТОР ХП КРОВАВОГО ЛО
         // ==========================================
         const bossSlider = document.getElementById('boss-hp-slider');
         const bossFill = document.getElementById('boss-hp-fill');
@@ -1161,29 +1386,29 @@
                 phaseBox.className = 'rounded-xl p-5 bg-emerald-950/35 border border-emerald-500/50 transition-all duration-300';
                 phaseTitle.textContent = 'Кровавый Ло повержен!';
                 phaseTitle.className = 'font-bold text-emerald-300 text-base sm:text-lg mb-1.5';
-                phaseDesc.innerHTML = 'Поздравляем! Собирайте лут, сдавайте квесты и забирайте заслуженный титул.';
+                phaseDesc.innerHTML = 'Отличная работа! Собирайте лут, сдавайте квесты и забирайте титулы.';
             } else if (hp <= 20) {
                 bossPanel.classList.add('enrage-active');
-                bossBadge.textContent = 'БАФ ЯРОСТИ! ЧИСТИТЬ СЕЙЧАС!';
+                bossBadge.textContent = 'ЯРОСТЬ! СРОЧНО ЧИСТКА!';
                 bossBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-600 text-white animate-pulse';
                 phaseBox.className = 'rounded-xl p-5 bg-red-950/60 border border-red-500/80 transition-all duration-300';
-                phaseTitle.textContent = '⚠️ 20% ХП — БАФ ЯРОСТИ! ЧИСТИТЬ СЕЙЧАС!';
+                phaseTitle.textContent = '⚠️ БОСС БАФНУЛСЯ НА ЯРОСТЬ! СРОЧНО ЧИСТКА (Изгнание / пуха с чисткой)!';
                 phaseTitle.className = 'font-bold text-red-300 text-base sm:text-lg mb-1.5';
-                phaseDesc.innerHTML = '<strong>ДРУИД, ИЗГНАНИЕ!</strong> Моментально снимите баф Ярости. Если чистки нет — вся пати жмёт иммунки, драки + 3чи и добивает босса.';
+                phaseDesc.innerHTML = 'Друид моментально кидает <strong>Изгнание</strong> (или снимайте пухой с чисткой). Остальные при необходимости жмут иммунки/3чи и добивают босса.';
             } else if (hp <= 25) {
-                bossBadge.textContent = 'Подготовка к 20%';
+                bossBadge.textContent = 'ПРИГОТОВИТЬ ЧИСТКУ!';
                 bossBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/25 text-amber-200 border border-amber-400/50';
                 phaseBox.className = 'rounded-xl p-5 bg-amber-950/35 border border-amber-500/50 transition-all duration-300';
-                phaseTitle.textContent = 'Фаза 25% — 21%: Внимание, скоро Ярость!';
+                phaseTitle.textContent = 'Фаза 25% — 21%: ПРИГОТОВИТЬ ЧИСТКУ! Друиду держать Изгнание наготове';
                 phaseTitle.className = 'font-bold text-amber-300 text-base sm:text-lg mb-1.5';
-                phaseDesc.innerHTML = 'Друид держит палец на <strong>Изгнании</strong>. Если идёте <strong>без друида</strong> — притормозите урон, подкопите чи и приготовьте драки + иммунки.';
+                phaseDesc.innerHTML = 'Совсем скоро 20% ХП — друид держит палец на <strong>Изгнании</strong>. Если идёте без друида, подготовьте иммунки, 3 чи и джинна.';
             } else {
                 bossBadge.textContent = 'Обычная фаза';
                 bossBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30';
                 phaseBox.className = 'rounded-xl p-5 bg-pwbg-900/90 border border-slate-800 transition-all duration-300';
-                phaseTitle.textContent = 'Фаза 100% — 26%: Стабильный бой';
+                phaseTitle.textContent = 'Фаза 100% — 26%: Стандартный раздамаг';
                 phaseTitle.className = 'font-bold text-gold-300 text-base sm:text-lg mb-1.5';
-                phaseDesc.innerHTML = 'Танк уверенно держит агр (отвернув босса от пати), прист ставит сферу, ДД спокойно бьют. Друид заранее следит за откатом <strong>Изгнания</strong>.';
+                phaseDesc.innerHTML = 'Стандартный раздамаг, драки, вспышки 3 чи. Танк держит агр, прист (если есть) ставит сферу.';
             }
         }
 
